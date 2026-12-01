@@ -1,14 +1,14 @@
 {
   "day": "2026-12-01",
-  "updated_at": "2026-12-01T04:27:14.721Z",
+  "updated_at": "2026-12-01T22:59:56.318Z",
   "counts": {
-    "total": 1371,
-    "mcp": 1336,
+    "total": 1377,
+    "mcp": 1342,
     "agents": 35
   },
   "high_water": {
-    "total": 1371,
-    "mcp": 1336,
+    "total": 1377,
+    "mcp": 1342,
     "agents": 35
   },
   "items": {
@@ -15092,6 +15092,72 @@
       "score": 40,
       "handshake": "ok",
       "hold_reason": "grower mcp-card /.well-known/mcp/server-card.json"
+    },
+    "mcp-adaption-api-prod-adaptionlabs-ai-api-v1-mcp": {
+      "id": "mcp-adaption-api-prod-adaptionlabs-ai-api-v1-mcp",
+      "kind": "mcp",
+      "name": "Adaption",
+      "target": "https://api.prod.adaptionlabs.ai/api/v1/mcp",
+      "approved_at": "2026-12-01T22:59:46.103Z",
+      "probed_at": "2026-12-01T22:59:46.103Z",
+      "score": 32,
+      "handshake": "ok",
+      "hold_reason": "grower remote-mcp-body 401"
+    },
+    "mcp-animatiq-mcp-animatiq-ai-mcp": {
+      "id": "mcp-animatiq-mcp-animatiq-ai-mcp",
+      "kind": "mcp",
+      "name": "Animatiq",
+      "target": "https://mcp.animatiq.ai/mcp",
+      "approved_at": "2026-12-01T22:59:48.660Z",
+      "probed_at": "2026-12-01T22:59:48.660Z",
+      "score": 35,
+      "handshake": "ok",
+      "hold_reason": "grower remote-json 200"
+    },
+    "mcp-arihaan-people-people-api-arihaan-ai-mcp": {
+      "id": "mcp-arihaan-people-people-api-arihaan-ai-mcp",
+      "kind": "mcp",
+      "name": "Arihaan People",
+      "target": "https://people-api.arihaan.ai/mcp",
+      "approved_at": "2026-12-01T22:59:49.664Z",
+      "probed_at": "2026-12-01T22:59:49.664Z",
+      "score": 32,
+      "handshake": "ok",
+      "hold_reason": "grower remote-mcp-body 401"
+    },
+    "mcp-ai-bolna-mcp-server-mcp-bolna-ai-api-mcp": {
+      "id": "mcp-ai-bolna-mcp-server-mcp-bolna-ai-api-mcp",
+      "kind": "mcp",
+      "name": "ai.bolna.mcp/server",
+      "target": "https://mcp.bolna.ai/api/mcp",
+      "approved_at": "2026-12-01T22:59:51.927Z",
+      "probed_at": "2026-12-01T22:59:51.927Z",
+      "score": 32,
+      "handshake": "ok",
+      "hold_reason": "grower remote-mcp-body 401"
+    },
+    "mcp-all-gas-no-brakes-mcp-allgasnobrakes-ai-mcp": {
+      "id": "mcp-all-gas-no-brakes-mcp-allgasnobrakes-ai-mcp",
+      "kind": "mcp",
+      "name": "All Gas No Brakes",
+      "target": "https://mcp.allgasnobrakes.ai/mcp",
+      "approved_at": "2026-12-01T22:59:52.654Z",
+      "probed_at": "2026-12-01T22:59:52.654Z",
+      "score": 32,
+      "handshake": "ok",
+      "hold_reason": "grower remote-mcp-body 405"
+    },
+    "mcp-sendra-whatsapp-api-chat-bobwork-ai-api-sendra-mcp": {
+      "id": "mcp-sendra-whatsapp-api-chat-bobwork-ai-api-sendra-mcp",
+      "kind": "mcp",
+      "name": "Sendra: WhatsApp API",
+      "target": "https://chat.bobwork.ai/api/sendra/mcp",
+      "approved_at": "2026-12-01T22:59:53.451Z",
+      "probed_at": "2026-12-01T22:59:53.451Z",
+      "score": 32,
+      "handshake": "ok",
+      "hold_reason": "grower remote-mcp-body 405"
     }
   },
   "policy": {
