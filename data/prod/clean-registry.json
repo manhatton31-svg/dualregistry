@@ -1,14 +1,14 @@
 {
-  "day": "2026-12-02",
-  "updated_at": "2026-12-02T18:08:23.703Z",
+  "day": "2026-12-03",
+  "updated_at": "2026-12-03T19:30:54.691Z",
   "counts": {
-    "total": 1383,
-    "mcp": 1348,
+    "total": 1389,
+    "mcp": 1354,
     "agents": 35
   },
   "high_water": {
-    "total": 1383,
-    "mcp": 1348,
+    "total": 1389,
+    "mcp": 1354,
     "agents": 35
   },
   "items": {
@@ -15224,6 +15224,72 @@
       "score": 40,
       "handshake": "ok",
       "hold_reason": "grower mcp-card /.well-known/mcp.json"
+    },
+    "mcp-1club-admin-docs-1club-ai-well-known-mcp-server-card-json": {
+      "id": "mcp-1club-admin-docs-1club-ai-well-known-mcp-server-card-json",
+      "kind": "mcp",
+      "name": "1club admin",
+      "target": "https://docs.1club.ai/.well-known/mcp/server-card.json",
+      "approved_at": "2026-12-03T19:30:46.105Z",
+      "probed_at": "2026-12-03T19:30:46.105Z",
+      "score": 40,
+      "handshake": "ok",
+      "hold_reason": "grower mcp-card /.well-known/mcp/server-card.json"
+    },
+    "mcp-spiral-public-api-spiral-ad-mcp": {
+      "id": "mcp-spiral-public-api-spiral-ad-mcp",
+      "kind": "mcp",
+      "name": "Spiral",
+      "target": "https://public-api.spiral.ad/mcp",
+      "approved_at": "2026-12-03T19:30:47.244Z",
+      "probed_at": "2026-12-03T19:30:47.244Z",
+      "score": 30,
+      "handshake": "ok",
+      "hold_reason": "grower post-initialize 401"
+    },
+    "mcp-anyformat-api-anyformat-ai-mcp": {
+      "id": "mcp-anyformat-api-anyformat-ai-mcp",
+      "kind": "mcp",
+      "name": "anyformat",
+      "target": "https://api.anyformat.ai/mcp",
+      "approved_at": "2026-12-03T19:30:52.044Z",
+      "probed_at": "2026-12-03T19:30:52.044Z",
+      "score": 30,
+      "handshake": "ok",
+      "hold_reason": "grower post-initialize 401"
+    },
+    "mcp-blaze-ai-dfy-blaze-ai-mcp": {
+      "id": "mcp-blaze-ai-dfy-blaze-ai-mcp",
+      "kind": "mcp",
+      "name": "Blaze AI",
+      "target": "https://dfy.blaze.ai/mcp",
+      "approved_at": "2026-12-03T19:30:52.438Z",
+      "probed_at": "2026-12-03T19:30:52.438Z",
+      "score": 28,
+      "handshake": "ok",
+      "hold_reason": "grower live-mcp-gate get=404 post=401"
+    },
+    "mcp-autotouch-ai-app-autotouch-ai-api-connected-apps-mcp": {
+      "id": "mcp-autotouch-ai-app-autotouch-ai-api-connected-apps-mcp",
+      "kind": "mcp",
+      "name": "Autotouch AI",
+      "target": "https://app.autotouch.ai/api/connected-apps/mcp",
+      "approved_at": "2026-12-03T19:30:53.693Z",
+      "probed_at": "2026-12-03T19:30:53.693Z",
+      "score": 32,
+      "handshake": "ok",
+      "hold_reason": "grower remote-mcp-body 401"
+    },
+    "mcp-bondren-mcp-bondren-ai-mcp": {
+      "id": "mcp-bondren-mcp-bondren-ai-mcp",
+      "kind": "mcp",
+      "name": "Bondren",
+      "target": "https://mcp.bondren.ai/mcp",
+      "approved_at": "2026-12-03T19:30:54.691Z",
+      "probed_at": "2026-12-03T19:30:54.691Z",
+      "score": 30,
+      "handshake": "ok",
+      "hold_reason": "grower post-initialize 401"
     }
   },
   "policy": {
