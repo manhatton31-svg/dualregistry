@@ -1,14 +1,14 @@
 {
   "day": "2026-12-06",
-  "updated_at": "2026-12-06T08:13:44.478Z",
+  "updated_at": "2026-12-06T17:13:27.319Z",
   "counts": {
-    "total": 1396,
-    "mcp": 1361,
+    "total": 1399,
+    "mcp": 1364,
     "agents": 35
   },
   "high_water": {
-    "total": 1396,
-    "mcp": 1361,
+    "total": 1399,
+    "mcp": 1364,
     "agents": 35
   },
   "items": {
@@ -15367,6 +15367,39 @@
       "score": 40,
       "handshake": "ok",
       "hold_reason": "grower mcp-card /.well-known/mcp/server-card.json"
+    },
+    "mcp-aedis-engineering-checks-mcp-aego-ai-mcp": {
+      "id": "mcp-aedis-engineering-checks-mcp-aego-ai-mcp",
+      "kind": "mcp",
+      "name": "Aedis engineering checks",
+      "target": "https://mcp.aego.ai/mcp",
+      "approved_at": "2026-12-06T17:13:20.901Z",
+      "probed_at": "2026-12-06T17:13:20.901Z",
+      "score": 32,
+      "handshake": "ok",
+      "hold_reason": "grower remote-mcp-body 401"
+    },
+    "mcp-backcrm-mcp-backcrm-ai-mcp": {
+      "id": "mcp-backcrm-mcp-backcrm-ai-mcp",
+      "kind": "mcp",
+      "name": "BackCRM",
+      "target": "https://mcp.backcrm.ai/mcp",
+      "approved_at": "2026-12-06T17:13:25.538Z",
+      "probed_at": "2026-12-06T17:13:25.538Z",
+      "score": 32,
+      "handshake": "ok",
+      "hold_reason": "grower remote-mcp-body 401"
+    },
+    "mcp-blubiu-mcp-blubiu-ai-api-v1-mcp": {
+      "id": "mcp-blubiu-mcp-blubiu-ai-api-v1-mcp",
+      "kind": "mcp",
+      "name": "Blubiu MCP",
+      "target": "https://blubiu.ai/api/v1/mcp",
+      "approved_at": "2026-12-06T17:13:25.615Z",
+      "probed_at": "2026-12-06T17:13:25.615Z",
+      "score": 32,
+      "handshake": "ok",
+      "hold_reason": "grower remote-mcp-body 401"
     }
   },
   "policy": {
