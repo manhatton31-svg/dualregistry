@@ -1,14 +1,14 @@
 {
-  "day": "2026-12-09",
-  "updated_at": "2026-12-09T14:39:34.860Z",
+  "day": "2026-12-10",
+  "updated_at": "2026-12-10T05:17:10.791Z",
   "counts": {
-    "total": 1418,
-    "mcp": 1383,
+    "total": 1421,
+    "mcp": 1386,
     "agents": 35
   },
   "high_water": {
-    "total": 1418,
-    "mcp": 1383,
+    "total": 1421,
+    "mcp": 1386,
     "agents": 35
   },
   "items": {
@@ -15609,6 +15609,39 @@
       "score": 40,
       "handshake": "ok",
       "hold_reason": "grower mcp-card /.well-known/mcp/server-card.json"
+    },
+    "mcp-marcus-marcus-marketinc-agency-mcp": {
+      "id": "mcp-marcus-marcus-marketinc-agency-mcp",
+      "kind": "mcp",
+      "name": "Marcus",
+      "target": "https://marcus.marketinc.agency/mcp",
+      "approved_at": "2026-12-10T05:17:01.331Z",
+      "probed_at": "2026-12-10T05:17:01.331Z",
+      "score": 32,
+      "handshake": "ok",
+      "hold_reason": "grower remote-mcp-body 401"
+    },
+    "mcp-botpatch-botpatch-ai-mcp": {
+      "id": "mcp-botpatch-botpatch-ai-mcp",
+      "kind": "mcp",
+      "name": "BotPatch",
+      "target": "https://botpatch.ai/mcp",
+      "approved_at": "2026-12-10T05:17:08.381Z",
+      "probed_at": "2026-12-10T05:17:08.381Z",
+      "score": 30,
+      "handshake": "ok",
+      "hold_reason": "grower post-initialize 200"
+    },
+    "mcp-bixia-agentic-gateway-bixia-ai-wp-json-bixia-mcp-v1-mcp": {
+      "id": "mcp-bixia-agentic-gateway-bixia-ai-wp-json-bixia-mcp-v1-mcp",
+      "kind": "mcp",
+      "name": "BixIA Agentic Gateway",
+      "target": "https://bixia.ai/wp-json/bixia-mcp/v1/mcp",
+      "approved_at": "2026-12-10T05:17:10.586Z",
+      "probed_at": "2026-12-10T05:17:10.586Z",
+      "score": 32,
+      "handshake": "ok",
+      "hold_reason": "grower remote-mcp-body 405"
     }
   },
   "policy": {
