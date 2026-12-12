@@ -1,14 +1,14 @@
 {
   "day": "2026-12-12",
-  "updated_at": "2026-12-12T03:58:35.420Z",
+  "updated_at": "2026-12-12T19:28:22.321Z",
   "counts": {
-    "total": 1428,
-    "mcp": 1393,
+    "total": 1434,
+    "mcp": 1399,
     "agents": 35
   },
   "high_water": {
-    "total": 1428,
-    "mcp": 1393,
+    "total": 1434,
+    "mcp": 1399,
     "agents": 35
   },
   "items": {
@@ -15719,6 +15719,72 @@
       "score": 32,
       "handshake": "ok",
       "hold_reason": "grower remote-mcp-body 405"
+    },
+    "mcp-actionplane-www-actionplane-ai-mcp": {
+      "id": "mcp-actionplane-www-actionplane-ai-mcp",
+      "kind": "mcp",
+      "name": "ActionPlane",
+      "target": "https://www.actionplane.ai/mcp",
+      "approved_at": "2026-12-12T19:28:12.804Z",
+      "probed_at": "2026-12-12T19:28:12.804Z",
+      "score": 30,
+      "handshake": "ok",
+      "hold_reason": "grower post-initialize 200"
+    },
+    "mcp-awardy-mcp-awardy-ai-well-known-mcp-server-card-json": {
+      "id": "mcp-awardy-mcp-awardy-ai-well-known-mcp-server-card-json",
+      "kind": "mcp",
+      "name": "Awardy",
+      "target": "https://mcp.awardy.ai/.well-known/mcp/server-card.json",
+      "approved_at": "2026-12-12T19:28:18.255Z",
+      "probed_at": "2026-12-12T19:28:18.255Z",
+      "score": 40,
+      "handshake": "ok",
+      "hold_reason": "grower mcp-card /.well-known/mcp/server-card.json"
+    },
+    "mcp-bazzly-www-bazzly-ai-well-known-mcp-json": {
+      "id": "mcp-bazzly-www-bazzly-ai-well-known-mcp-json",
+      "kind": "mcp",
+      "name": "Bazzly",
+      "target": "https://www.bazzly.ai/.well-known/mcp.json",
+      "approved_at": "2026-12-12T19:28:18.616Z",
+      "probed_at": "2026-12-12T19:28:18.616Z",
+      "score": 40,
+      "handshake": "ok",
+      "hold_reason": "grower mcp-card /.well-known/mcp.json"
+    },
+    "mcp-cytrix-r2-cytric-apps-azwell-ai-well-known-mcp-server-card-json": {
+      "id": "mcp-cytrix-r2-cytric-apps-azwell-ai-well-known-mcp-server-card-json",
+      "kind": "mcp",
+      "name": "Cytrix · r2",
+      "target": "https://cytric.apps.azwell.ai/.well-known/mcp/server-card.json",
+      "approved_at": "2026-12-12T19:28:18.957Z",
+      "probed_at": "2026-12-12T19:28:18.957Z",
+      "score": 40,
+      "handshake": "ok",
+      "hold_reason": "grower mcp-card /.well-known/mcp/server-card.json"
+    },
+    "mcp-benlo-app-benlo-ai-mcp": {
+      "id": "mcp-benlo-app-benlo-ai-mcp",
+      "kind": "mcp",
+      "name": "Benlo",
+      "target": "https://app.benlo.ai/mcp",
+      "approved_at": "2026-12-12T19:28:19.943Z",
+      "probed_at": "2026-12-12T19:28:19.943Z",
+      "score": 28,
+      "handshake": "ok",
+      "hold_reason": "grower live-mcp-gate get=405 post=401"
+    },
+    "mcp-ausvector-mcp-ausvector-ai-mcp": {
+      "id": "mcp-ausvector-mcp-ausvector-ai-mcp",
+      "kind": "mcp",
+      "name": "Ausvector",
+      "target": "https://mcp.ausvector.ai/mcp",
+      "approved_at": "2026-12-12T19:28:20.145Z",
+      "probed_at": "2026-12-12T19:28:20.145Z",
+      "score": 30,
+      "handshake": "ok",
+      "hold_reason": "grower post-initialize 401"
     }
   },
   "policy": {
