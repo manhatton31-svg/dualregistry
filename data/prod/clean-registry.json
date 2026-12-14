@@ -1,14 +1,14 @@
 {
-  "day": "2026-12-13",
-  "updated_at": "2026-12-13T23:47:41.459Z",
+  "day": "2026-12-14",
+  "updated_at": "2026-12-14T12:33:23.016Z",
   "counts": {
-    "total": 1436,
-    "mcp": 1401,
+    "total": 1439,
+    "mcp": 1404,
     "agents": 35
   },
   "high_water": {
-    "total": 1436,
-    "mcp": 1401,
+    "total": 1439,
+    "mcp": 1404,
     "agents": 35
   },
   "items": {
@@ -15807,6 +15807,39 @@
       "score": 40,
       "handshake": "ok",
       "hold_reason": "grower mcp-card /.well-known/mcp/server-card.json"
+    },
+    "mcp-agentpublish-agentpublish-ai-api-mcp": {
+      "id": "mcp-agentpublish-agentpublish-ai-api-mcp",
+      "kind": "mcp",
+      "name": "AgentPublish",
+      "target": "https://agentpublish.ai/api/mcp",
+      "approved_at": "2026-12-14T12:33:17.561Z",
+      "probed_at": "2026-12-14T12:33:17.561Z",
+      "score": 32,
+      "handshake": "ok",
+      "hold_reason": "grower remote-mcp-body 401"
+    },
+    "mcp-arcopolis-api-arcopolis-ai-mcp": {
+      "id": "mcp-arcopolis-api-arcopolis-ai-mcp",
+      "kind": "mcp",
+      "name": "Arcopolis",
+      "target": "https://api.arcopolis.ai/mcp",
+      "approved_at": "2026-12-14T12:33:17.990Z",
+      "probed_at": "2026-12-14T12:33:17.990Z",
+      "score": 32,
+      "handshake": "ok",
+      "hold_reason": "grower remote-mcp-body 405"
+    },
+    "mcp-anosys-ai-console-anosys-ai-mcp": {
+      "id": "mcp-anosys-ai-console-anosys-ai-mcp",
+      "kind": "mcp",
+      "name": "Anosys.ai",
+      "target": "https://console.anosys.ai/mcp",
+      "approved_at": "2026-12-14T12:33:18.002Z",
+      "probed_at": "2026-12-14T12:33:18.002Z",
+      "score": 32,
+      "handshake": "ok",
+      "hold_reason": "grower remote-mcp-body 401"
     }
   },
   "policy": {
