@@ -1,14 +1,14 @@
 {
   "day": "2026-12-17",
-  "updated_at": "2026-12-17T20:41:35.567Z",
+  "updated_at": "2026-12-17T23:54:18.465Z",
   "counts": {
-    "total": 1454,
-    "mcp": 1419,
+    "total": 1456,
+    "mcp": 1421,
     "agents": 35
   },
   "high_water": {
-    "total": 1454,
-    "mcp": 1419,
+    "total": 1456,
+    "mcp": 1421,
     "agents": 35
   },
   "items": {
@@ -16005,6 +16005,28 @@
       "score": 30,
       "handshake": "ok",
       "hold_reason": "grower post-initialize 200"
+    },
+    "mcp-bankanalysis-mcp-bankanalysis-ai-mcp": {
+      "id": "mcp-bankanalysis-mcp-bankanalysis-ai-mcp",
+      "kind": "mcp",
+      "name": "BankAnalysis",
+      "target": "https://mcp.bankanalysis.ai/mcp",
+      "approved_at": "2026-12-17T23:54:14.407Z",
+      "probed_at": "2026-12-17T23:54:14.407Z",
+      "score": 32,
+      "handshake": "ok",
+      "hold_reason": "grower remote-mcp-body 405"
+    },
+    "mcp-baker-bakeragent-ai-mcp": {
+      "id": "mcp-baker-bakeragent-ai-mcp",
+      "kind": "mcp",
+      "name": "Baker",
+      "target": "https://bakeragent.ai/mcp",
+      "approved_at": "2026-12-17T23:54:14.435Z",
+      "probed_at": "2026-12-17T23:54:14.435Z",
+      "score": 32,
+      "handshake": "ok",
+      "hold_reason": "grower remote-mcp-body 401"
     }
   },
   "policy": {
