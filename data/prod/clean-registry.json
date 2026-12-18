@@ -1,14 +1,14 @@
 {
   "day": "2026-12-18",
-  "updated_at": "2026-12-18T10:27:35.217Z",
+  "updated_at": "2026-12-18T16:28:11.042Z",
   "counts": {
-    "total": 1456,
-    "mcp": 1421,
+    "total": 1458,
+    "mcp": 1423,
     "agents": 35
   },
   "high_water": {
-    "total": 1456,
-    "mcp": 1421,
+    "total": 1458,
+    "mcp": 1423,
     "agents": 35
   },
   "items": {
@@ -16027,6 +16027,28 @@
       "score": 32,
       "handshake": "ok",
       "hold_reason": "grower remote-mcp-body 401"
+    },
+    "mcp-switchcheck-01010101-ai-switch-switch-01010101-ai-mcp": {
+      "id": "mcp-switchcheck-01010101-ai-switch-switch-01010101-ai-mcp",
+      "kind": "mcp",
+      "name": "SwitchCheck·开关凭证 (01010101.ai switch)",
+      "target": "https://switch.01010101.ai/mcp",
+      "approved_at": "2026-12-18T16:27:58.364Z",
+      "probed_at": "2026-12-18T16:27:58.364Z",
+      "score": 35,
+      "handshake": "ok",
+      "hold_reason": "grower remote-json 200"
+    },
+    "mcp-01010101-ai-tools-tools-01010101-ai-mcp": {
+      "id": "mcp-01010101-ai-tools-tools-01010101-ai-mcp",
+      "kind": "mcp",
+      "name": "百工箱·能力地图 (01010101.ai tools)",
+      "target": "https://tools.01010101.ai/mcp",
+      "approved_at": "2026-12-18T16:27:58.524Z",
+      "probed_at": "2026-12-18T16:27:58.524Z",
+      "score": 35,
+      "handshake": "ok",
+      "hold_reason": "grower remote-json 200"
     }
   },
   "policy": {
