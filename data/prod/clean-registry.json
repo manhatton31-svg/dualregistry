@@ -1,14 +1,14 @@
 {
-  "day": "2026-12-20",
-  "updated_at": "2026-12-20T21:07:21.160Z",
+  "day": "2026-12-21",
+  "updated_at": "2026-12-21T00:23:52.922Z",
   "counts": {
-    "total": 1467,
-    "mcp": 1432,
+    "total": 1469,
+    "mcp": 1434,
     "agents": 35
   },
   "high_water": {
-    "total": 1467,
-    "mcp": 1432,
+    "total": 1469,
+    "mcp": 1434,
     "agents": 35
   },
   "items": {
@@ -16148,6 +16148,28 @@
       "score": 32,
       "handshake": "ok",
       "hold_reason": "grower remote-mcp-body 405"
+    },
+    "mcp-astrocodex-my-charts-api-astrocodex-ai-api-v1-mcp": {
+      "id": "mcp-astrocodex-my-charts-api-astrocodex-ai-api-v1-mcp",
+      "kind": "mcp",
+      "name": "AstroCodex: My Charts",
+      "target": "https://api.astrocodex.ai/api/v1/mcp",
+      "approved_at": "2026-12-21T00:23:51.404Z",
+      "probed_at": "2026-12-21T00:23:51.404Z",
+      "score": 30,
+      "handshake": "ok",
+      "hold_reason": "grower post-initialize 401"
+    },
+    "mcp-astrocodex-astrology-engine-engine-astrocodex-ai-v1-mcp": {
+      "id": "mcp-astrocodex-astrology-engine-engine-astrocodex-ai-v1-mcp",
+      "kind": "mcp",
+      "name": "AstroCodex Astrology Engine",
+      "target": "https://engine.astrocodex.ai/v1/mcp",
+      "approved_at": "2026-12-21T00:23:51.855Z",
+      "probed_at": "2026-12-21T00:23:51.855Z",
+      "score": 28,
+      "handshake": "ok",
+      "hold_reason": "grower live-mcp-gate get=401 post=401"
     }
   },
   "policy": {
