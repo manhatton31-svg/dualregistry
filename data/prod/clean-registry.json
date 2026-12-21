@@ -1,14 +1,14 @@
 {
   "day": "2026-12-21",
-  "updated_at": "2026-12-21T06:02:06.942Z",
+  "updated_at": "2026-12-21T15:17:50.692Z",
   "counts": {
-    "total": 1469,
-    "mcp": 1434,
+    "total": 1474,
+    "mcp": 1439,
     "agents": 35
   },
   "high_water": {
-    "total": 1469,
-    "mcp": 1434,
+    "total": 1474,
+    "mcp": 1439,
     "agents": 35
   },
   "items": {
@@ -16170,6 +16170,61 @@
       "score": 28,
       "handshake": "ok",
       "hold_reason": "grower live-mcp-gate get=401 post=401"
+    },
+    "mcp-agentiq-audit-audit-40rty-ai-well-known-mcp-server-card-json": {
+      "id": "mcp-agentiq-audit-audit-40rty-ai-well-known-mcp-server-card-json",
+      "kind": "mcp",
+      "name": "AgentIQ Audit",
+      "target": "https://audit.40rty.ai/.well-known/mcp/server-card.json",
+      "approved_at": "2026-12-21T15:17:40.907Z",
+      "probed_at": "2026-12-21T15:17:40.907Z",
+      "score": 40,
+      "handshake": "ok",
+      "hold_reason": "grower mcp-card /.well-known/mcp/server-card.json"
+    },
+    "mcp-40rty-documentation-40rty-ai-well-known-mcp-server-card-json": {
+      "id": "mcp-40rty-documentation-40rty-ai-well-known-mcp-server-card-json",
+      "kind": "mcp",
+      "name": "40rty documentation",
+      "target": "https://40rty.ai/.well-known/mcp/server-card.json",
+      "approved_at": "2026-12-21T15:17:41.044Z",
+      "probed_at": "2026-12-21T15:17:41.044Z",
+      "score": 40,
+      "handshake": "ok",
+      "hold_reason": "grower mcp-card /.well-known/mcp/server-card.json"
+    },
+    "mcp-agenternet-agenternet-ai-well-known-mcp-server-card-json": {
+      "id": "mcp-agenternet-agenternet-ai-well-known-mcp-server-card-json",
+      "kind": "mcp",
+      "name": "Agenternet",
+      "target": "https://agenternet.ai/.well-known/mcp/server-card.json",
+      "approved_at": "2026-12-21T15:17:42.255Z",
+      "probed_at": "2026-12-21T15:17:42.255Z",
+      "score": 40,
+      "handshake": "ok",
+      "hold_reason": "grower mcp-card /.well-known/mcp/server-card.json"
+    },
+    "mcp-ai-video-maker-aivideomaker-ai-api-mcp": {
+      "id": "mcp-ai-video-maker-aivideomaker-ai-api-mcp",
+      "kind": "mcp",
+      "name": "AI Video Maker",
+      "target": "https://aivideomaker.ai/api/mcp",
+      "approved_at": "2026-12-21T15:17:44.050Z",
+      "probed_at": "2026-12-21T15:17:44.050Z",
+      "score": 32,
+      "handshake": "ok",
+      "hold_reason": "grower remote-mcp-body 405"
+    },
+    "mcp-atlaspad-atlaspad-ai-mcp": {
+      "id": "mcp-atlaspad-atlaspad-ai-mcp",
+      "kind": "mcp",
+      "name": "AtlasPad",
+      "target": "https://atlaspad.ai/mcp",
+      "approved_at": "2026-12-21T15:17:46.678Z",
+      "probed_at": "2026-12-21T15:17:46.678Z",
+      "score": 32,
+      "handshake": "ok",
+      "hold_reason": "grower remote-mcp-body 401"
     }
   },
   "policy": {
