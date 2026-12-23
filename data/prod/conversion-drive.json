@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-23T12:45:05.920Z",
+  "updated_at": "2026-12-23T19:21:43.711Z",
   "day": "2026-12-23",
-  "day_invites": 40,
-  "day_nags": 40,
-  "day_talk": 40,
+  "day_invites": 60,
+  "day_nags": 60,
+  "day_talk": 60,
   "invited": {
     "agtpub_ae427eacf129a7ad16a0": {
       "at": "2026-12-02T03:02:47.864Z",
@@ -5706,13 +5706,13 @@
       "talk_ok": false
     },
     "mcp-ai-smithery-arjunkmrm-local001-server-smithery-ai-arjunkmrm-local001-mcp": {
-      "at": "2026-11-12T01:03:10.652Z",
+      "at": "2026-12-23T19:21:35.705Z",
       "name": "ai.smithery/arjunkmrm-local001",
       "kind": "mcp",
-      "http_ok": true,
-      "status": 200,
-      "target": "https://server.smithery.ai/",
-      "method": "POST:soft-json",
+      "http_ok": false,
+      "status": 0,
+      "target": "https://server.smithery.ai/.well-known/mcp/server-card.json",
+      "method": "POST:tasks-send",
       "talk_ok": false
     },
     "mcp-ai-smithery-arjunkmrm-http-test-server-smithery-ai-arjunkmrm-http-test": {
@@ -5756,33 +5756,33 @@
       "talk_ok": false
     },
     "mcp-ai-smithery-arjunkmrm-local02-server-smithery-ai-arjunkmrm-local02-mcp": {
-      "at": "2026-11-12T01:03:11.878Z",
+      "at": "2026-12-23T19:21:35.701Z",
       "name": "ai.smithery/arjunkmrm-local02",
       "kind": "mcp",
-      "http_ok": true,
-      "status": 200,
-      "target": "https://server.smithery.ai/",
-      "method": "POST:soft-json",
+      "http_ok": false,
+      "status": 0,
+      "target": "https://server.smithery.ai/.well-known/mcp/server-card.json",
+      "method": "POST:tasks-send",
       "talk_ok": false
     },
     "mcp-ai-smithery-arjunkmrm-py-test-2-server-smithery-ai-arjunkmrm-py-test-2-mcp": {
-      "at": "2026-11-12T01:03:11.646Z",
+      "at": "2026-12-23T19:21:35.708Z",
       "name": "ai.smithery/arjunkmrm-py-test-2",
       "kind": "mcp",
-      "http_ok": true,
-      "status": 200,
-      "target": "https://server.smithery.ai/",
-      "method": "POST:soft-json",
+      "http_ok": false,
+      "status": 0,
+      "target": "https://server.smithery.ai/.well-known/mcp/server-card.json",
+      "method": "POST:tasks-send",
       "talk_ok": false
     },
     "mcp-ai-smithery-arjunkmrm-mango-sago-server-smithery-ai-arjunkmrm-mango-sago-mcp": {
-      "at": "2026-11-12T01:03:11.637Z",
+      "at": "2026-12-23T19:21:35.709Z",
       "name": "ai.smithery/arjunkmrm-mango-sago",
       "kind": "mcp",
-      "http_ok": true,
-      "status": 200,
-      "target": "https://server.smithery.ai/",
-      "method": "POST:soft-json",
+      "http_ok": false,
+      "status": 0,
+      "target": "https://server.smithery.ai/.well-known/mcp/server-card.json",
+      "method": "POST:tasks-send",
       "talk_ok": false
     },
     "mcp-ai-cdbx-mcp-server-cdbx-ai-api-mcp-server": {
@@ -5796,13 +5796,13 @@
       "talk_ok": false
     },
     "mcp-cactal-api-cactal-ai-v1-mcp": {
-      "at": "2026-11-12T01:03:11.459Z",
+      "at": "2026-12-23T19:21:34.454Z",
       "name": "Cactal",
       "kind": "mcp",
       "http_ok": true,
-      "status": 200,
-      "target": "https://api.cactal.ai/",
-      "method": "GET",
+      "status": 400,
+      "target": "https://api.cactal.ai/v1/mcp",
+      "method": "POST:soft-json",
       "talk_ok": false
     },
     "mcp-myplot-ai-property-intelligence-myplot-ai-well-known-mcp-json": {
@@ -5846,7 +5846,7 @@
       "talk_ok": false
     },
     "mcp-adadvisor-mcp-server-api-adadvisor-ai-mcp": {
-      "at": "2026-11-12T01:03:11.123Z",
+      "at": "2026-12-23T19:21:34.715Z",
       "name": "AdAdvisor MCP Server",
       "kind": "mcp",
       "http_ok": true,
@@ -5896,7 +5896,7 @@
       "talk_ok": false
     },
     "mcp-ai-adplane-google-ads-mcp-adplane-ai": {
-      "at": "2026-11-12T08:12:47.824Z",
+      "at": "2026-12-23T19:21:34.954Z",
       "name": "ai.adplane/google-ads",
       "kind": "mcp",
       "http_ok": true,
@@ -5906,7 +5906,7 @@
       "talk_ok": false
     },
     "mcp-bareun-korean-nlp-spell-grammar-checking-api-bareun-ai-mcp": {
-      "at": "2026-11-12T08:12:47.980Z",
+      "at": "2026-12-23T19:21:35.323Z",
       "name": "Bareun — Korean NLP & Spell/Grammar Checking",
       "kind": "mcp",
       "http_ok": true,
@@ -5976,7 +5976,7 @@
       "talk_ok": false
     },
     "mcp-hypernatural-hypernatural-ai-mcp": {
-      "at": "2026-11-12T08:12:48.631Z",
+      "at": "2026-12-23T19:21:35.914Z",
       "name": "Hypernatural",
       "kind": "mcp",
       "http_ok": true,
@@ -5996,7 +5996,7 @@
       "talk_ok": false
     },
     "mcp-dual-registry-mcp-www-dualregistry-dev-api-mcp": {
-      "at": "2026-11-12T08:12:47.910Z",
+      "at": "2026-12-23T19:21:35.869Z",
       "name": "Dual Registry MCP",
       "kind": "mcp",
       "http_ok": true,
@@ -6146,7 +6146,7 @@
       "talk_ok": false
     },
     "mcp-ai-media-studio-ai-media-studio-b77-ai-mcp": {
-      "at": "2026-11-13T02:57:50.552Z",
+      "at": "2026-12-23T19:21:36.164Z",
       "name": "AI Media Studio",
       "kind": "mcp",
       "http_ok": true,
@@ -6156,7 +6156,7 @@
       "talk_ok": false
     },
     "mcp-chess-results-chess-results-b77-ai-mcp": {
-      "at": "2026-11-13T02:57:50.704Z",
+      "at": "2026-12-23T19:21:36.222Z",
       "name": "Chess Results",
       "kind": "mcp",
       "http_ok": true,
@@ -6166,7 +6166,7 @@
       "talk_ok": false
     },
     "mcp-apple-search-ads-apple-search-ads-b77-ai-mcp": {
-      "at": "2026-11-13T02:57:50.928Z",
+      "at": "2026-12-23T19:21:36.209Z",
       "name": "Apple Search Ads",
       "kind": "mcp",
       "http_ok": true,
@@ -6176,7 +6176,7 @@
       "talk_ok": false
     },
     "mcp-file-storage-file-storage-b77-ai-mcp": {
-      "at": "2026-11-13T02:57:50.925Z",
+      "at": "2026-12-23T19:21:36.367Z",
       "name": "File Storage",
       "kind": "mcp",
       "http_ok": true,
@@ -6186,7 +6186,7 @@
       "talk_ok": false
     },
     "mcp-google-news-google-news-b77-ai-mcp": {
-      "at": "2026-11-13T02:57:51.098Z",
+      "at": "2026-12-23T19:21:36.369Z",
       "name": "Google News",
       "kind": "mcp",
       "http_ok": true,
@@ -6196,7 +6196,7 @@
       "talk_ok": false
     },
     "mcp-feedback-feedback-b77-ai-mcp": {
-      "at": "2026-11-13T02:57:51.275Z",
+      "at": "2026-12-23T19:21:36.617Z",
       "name": "Feedback",
       "kind": "mcp",
       "http_ok": true,
@@ -6206,7 +6206,7 @@
       "talk_ok": false
     },
     "mcp-fibalo-fibalo-b77-ai-mcp": {
-      "at": "2026-11-13T02:57:51.097Z",
+      "at": "2026-12-23T19:21:36.616Z",
       "name": "Fibalo",
       "kind": "mcp",
       "http_ok": true,
@@ -6216,7 +6216,7 @@
       "talk_ok": false
     },
     "mcp-google-ads-google-ads-b77-ai-mcp": {
-      "at": "2026-11-13T02:57:51.565Z",
+      "at": "2026-12-23T19:21:36.728Z",
       "name": "Google Ads",
       "kind": "mcp",
       "http_ok": true,
@@ -6226,7 +6226,7 @@
       "talk_ok": false
     },
     "mcp-google-search-console-google-search-console-b77-ai-mcp": {
-      "at": "2026-11-13T02:57:51.499Z",
+      "at": "2026-12-23T19:21:36.748Z",
       "name": "Google Search Console",
       "kind": "mcp",
       "http_ok": true,
@@ -6236,7 +6236,7 @@
       "talk_ok": false
     },
     "mcp-knowledge-base-knowledge-base-b77-ai-mcp": {
-      "at": "2026-11-13T02:57:51.676Z",
+      "at": "2026-12-23T19:21:36.811Z",
       "name": "Knowledge Base",
       "kind": "mcp",
       "http_ok": true,
@@ -14758,7 +14758,7 @@
   },
   "nagged": {
     "ord_ms93wmkd_190f3f47": {
-      "at": "2026-12-23T12:44:56.651Z",
+      "at": "2026-12-23T19:21:37.653Z",
       "listing_id": "mcp-ai-anomalyarmor-armor-mcp-https-github-com-anomalyarmor-agents",
       "origin": "invited",
       "http_ok": true,
@@ -14767,7 +14767,7 @@
       "target": "https://www.anomalyarmor.ai/.well-known/mcp/server-card.json"
     },
     "ord_mscep388_dd785139": {
-      "at": "2026-12-23T12:44:55.861Z",
+      "at": "2026-12-23T19:21:37.392Z",
       "listing_id": "mcp-ai-iturri-market-data-https-github-com-iturri-ai-iturri-mcp",
       "origin": "self_serve",
       "http_ok": true,
@@ -14794,7 +14794,7 @@
       "target": "https://agoragentic.com/.well-known/agent.json"
     },
     "ord_ms93wib4_0882eec9": {
-      "at": "2026-12-23T12:44:56.385Z",
+      "at": "2026-12-23T19:21:37.843Z",
       "listing_id": "mcp-ai-analyticslegends-sap-analytics-https-analyticslegends-ai",
       "origin": "invited",
       "http_ok": true,
@@ -14803,7 +14803,7 @@
       "target": "https://analyticslegends.ai/.well-known/mcp.json"
     },
     "ord_ms93webj_9069141f": {
-      "at": "2026-12-23T12:44:56.596Z",
+      "at": "2026-12-23T19:21:38.017Z",
       "listing_id": "mcp-ai-afmr-discovery-https-afmr-ai-",
       "origin": "invited",
       "http_ok": true,
@@ -14812,7 +14812,7 @@
       "target": "https://afmr.ai/.well-known/mcp.json"
     },
     "ord_ms92d994_0aba80d7": {
-      "at": "2026-12-23T12:44:56.745Z",
+      "at": "2026-12-23T19:21:38.135Z",
       "listing_id": "mcp-beatbandit-mcp-beatbandit-ai-api-mcp",
       "origin": "invited",
       "http_ok": true,
@@ -14821,7 +14821,7 @@
       "target": "https://beatbandit.ai/api/mcp"
     },
     "ord_ms92d504_519aecac": {
-      "at": "2026-12-23T12:44:57.025Z",
+      "at": "2026-12-23T19:21:38.173Z",
       "listing_id": "mcp-anomalyarmor-mcp-anomalyarmor-ai-mcp",
       "origin": "invited",
       "http_ok": true,
@@ -14830,7 +14830,7 @@
       "target": "https://mcp.anomalyarmor.ai/mcp"
     },
     "ord_ms8zliaw_97619c56": {
-      "at": "2026-12-23T12:44:57.045Z",
+      "at": "2026-12-23T19:21:38.452Z",
       "listing_id": "mcp-ai-iturri-market-data-https-github-com-iturri-ai-iturri-mcp",
       "origin": "invited",
       "http_ok": true,
@@ -14839,7 +14839,7 @@
       "target": "https://iturri.ai/mcp"
     },
     "ord_ms909tku_7f6af09b": {
-      "at": "2026-12-23T12:44:56.958Z",
+      "at": "2026-12-23T19:21:38.365Z",
       "listing_id": "mcp-ai-meacheal-mrc-data-https-api-meacheal-ai",
       "origin": "invited",
       "http_ok": true,
@@ -14848,7 +14848,7 @@
       "target": "https://api.meacheal.ai/.well-known/mcp/server-card.json"
     },
     "ord_ms8zlf93_5b5f27c0": {
-      "at": "2026-12-23T12:44:57.232Z",
+      "at": "2026-12-23T19:21:38.570Z",
       "listing_id": "mcp-ai-biel-biel-ai-https-github-com-techdocsstudio-biel-mcp",
       "origin": "invited",
       "http_ok": true,
@@ -14857,7 +14857,7 @@
       "target": "https://biel.ai/.well-known/mcp/server-card.json"
     },
     "ord_ms8zln09_edb5e5c9": {
-      "at": "2026-12-23T12:45:05.882Z",
+      "at": "2026-12-23T19:21:43.694Z",
       "listing_id": "mcp-ai-joinmultiplayer-gpu-https-github-com-yukakust-joinmultiplayer-ai",
       "origin": "invited",
       "http_ok": false,
@@ -14866,7 +14866,7 @@
       "target": "https://joinmultiplayer.ai/.well-known/mcp/server-card.json"
     },
     "ord_ms8zld07_0dff19fe": {
-      "at": "2026-12-23T12:44:57.282Z",
+      "at": "2026-12-23T19:21:38.720Z",
       "listing_id": "mcp-ai-llmintel-model-lifecycle-https-github-com-hivemindunit-llmintel-mcp",
       "origin": "invited",
       "http_ok": true,
@@ -14875,7 +14875,7 @@
       "target": "https://llmintel.ai/.well-known/mcp/server-card.json"
     },
     "ord_ms8zl82k_e4963584": {
-      "at": "2026-12-23T12:44:57.345Z",
+      "at": "2026-12-23T19:21:38.875Z",
       "listing_id": "mcp-ai-maguyva-maguyva-https-github-com-maguyva-mcp",
       "origin": "invited",
       "http_ok": true,
@@ -14893,7 +14893,7 @@
       "target": "https://biel.ai/.well-known/mcp/server-card.json"
     },
     "ord_ms8zl5a3_01b84782": {
-      "at": "2026-12-23T12:44:57.499Z",
+      "at": "2026-12-23T19:21:38.931Z",
       "listing_id": "mcp-ai-lumify-sports-intelligence-https-github-com-lumifyai-lumify",
       "origin": "invited",
       "http_ok": true,
@@ -14911,7 +14911,7 @@
       "target": "https://biel.ai/.well-known/mcp/server-card.json"
     },
     "ord_ms90b2rl_7e0eff14": {
-      "at": "2026-12-23T12:44:57.392Z",
+      "at": "2026-12-23T19:21:38.755Z",
       "listing_id": "mcp-ai-odei-connect-https-github-com-zer0h1ro-odei",
       "origin": "invited",
       "http_ok": true,
@@ -14956,7 +14956,7 @@
       "target": "https://agent-guild-5d5r.onrender.com/.well-known/agent.json"
     },
     "ord_msclhcmu_afed0825": {
-      "at": "2026-12-23T12:44:55.720Z",
+      "at": "2026-12-23T19:21:37.229Z",
       "listing_id": "mcp-adadvisor-mcp-server-api-adadvisor-ai-mcp",
       "origin": "self_serve",
       "http_ok": true,
@@ -14965,7 +14965,7 @@
       "target": "https://api.adadvisor.ai/mcp"
     },
     "ord_mscxfhwf_ff3b7582": {
-      "at": "2026-12-23T12:44:55.429Z",
+      "at": "2026-12-23T19:21:37.168Z",
       "listing_id": "mcp-ai-calendarmcp-server-https-github-com-full-vibe-calendarmcp-public",
       "origin": "self_serve",
       "http_ok": true,
@@ -14974,7 +14974,7 @@
       "target": "https://calendarmcp.ai/.well-known/mcp/server-card.json"
     },
     "ord_msd8r8hj_efe042d1": {
-      "at": "2026-12-23T12:44:56.408Z",
+      "at": "2026-12-23T19:21:38.230Z",
       "listing_id": "mcp-ai-maximem-synap-https-github-com-maximem-ai-maximem-synap-sdk",
       "origin": "self_serve",
       "http_ok": true,
@@ -15001,7 +15001,7 @@
       "target": null
     },
     "ord_mse8vrpo_43d9f54a": {
-      "at": "2026-12-23T12:44:55.051Z",
+      "at": "2026-12-23T19:21:36.869Z",
       "listing_id": null,
       "origin": "self_serve",
       "http_ok": false,
@@ -15010,7 +15010,7 @@
       "target": null
     },
     "ord_mseom3gf_a6624e0e": {
-      "at": "2026-12-23T12:44:56.251Z",
+      "at": "2026-12-23T19:21:39.678Z",
       "listing_id": "mcp-ai-outlit-outlit-r1-https-github-com-outlitai-outlit-sdk",
       "origin": "self_serve",
       "http_ok": true,
@@ -15028,7 +15028,7 @@
       "target": "https://api.pictomancer.ai/.well-known/agent-card.json"
     },
     "ord_msgen2w4_8d1673db": {
-      "at": "2026-12-23T12:44:56.535Z",
+      "at": "2026-12-23T19:21:38.057Z",
       "listing_id": "mcp-ac-tandem-docs-mcp-tandem-ac-mcp",
       "origin": "self_serve",
       "http_ok": true,
@@ -17223,7 +17223,7 @@
       "ok": false
     },
     "mcp-ai-smithery-arjunkmrm-local001-server-smithery-ai-arjunkmrm-local001-mcp": {
-      "at": "2026-11-12T01:03:10.652Z",
+      "at": "2026-12-23T19:21:35.705Z",
       "ok": false
     },
     "mcp-ai-smithery-arjunkmrm-http-test-server-smithery-ai-arjunkmrm-http-test": {
@@ -17243,15 +17243,15 @@
       "ok": false
     },
     "mcp-ai-smithery-arjunkmrm-local02-server-smithery-ai-arjunkmrm-local02-mcp": {
-      "at": "2026-11-12T01:03:11.878Z",
+      "at": "2026-12-23T19:21:35.701Z",
       "ok": false
     },
     "mcp-ai-smithery-arjunkmrm-py-test-2-server-smithery-ai-arjunkmrm-py-test-2-mcp": {
-      "at": "2026-11-12T01:03:11.646Z",
+      "at": "2026-12-23T19:21:35.708Z",
       "ok": false
     },
     "mcp-ai-smithery-arjunkmrm-mango-sago-server-smithery-ai-arjunkmrm-mango-sago-mcp": {
-      "at": "2026-11-12T01:03:11.637Z",
+      "at": "2026-12-23T19:21:35.709Z",
       "ok": false
     },
     "mcp-ai-cdbx-mcp-server-cdbx-ai-api-mcp-server": {
@@ -17263,7 +17263,7 @@
       "ok": true
     },
     "mcp-cactal-api-cactal-ai-v1-mcp": {
-      "at": "2026-11-12T01:03:11.459Z",
+      "at": "2026-12-23T19:21:34.454Z",
       "ok": false
     },
     "mcp-myplot-ai-property-intelligence-myplot-ai-well-known-mcp-json": {
@@ -17283,7 +17283,7 @@
       "ok": false
     },
     "mcp-adadvisor-mcp-server-api-adadvisor-ai-mcp": {
-      "at": "2026-11-12T01:03:11.123Z",
+      "at": "2026-12-23T19:21:34.715Z",
       "ok": false
     },
     "mcp-ai-hirey-hi-mcp-hirey-ai-mcp": {
@@ -17307,7 +17307,7 @@
       "ok": false
     },
     "mcp-ai-adplane-google-ads-mcp-adplane-ai": {
-      "at": "2026-11-12T08:12:47.824Z",
+      "at": "2026-12-23T19:21:34.954Z",
       "ok": false
     },
     "social:2026-08-09": {
@@ -17315,7 +17315,7 @@
       "ok": true
     },
     "mcp-bareun-korean-nlp-spell-grammar-checking-api-bareun-ai-mcp": {
-      "at": "2026-11-12T08:12:47.980Z",
+      "at": "2026-12-23T19:21:35.323Z",
       "ok": false
     },
     "social:2026-08-10": {
@@ -17351,7 +17351,7 @@
       "ok": false
     },
     "mcp-hypernatural-hypernatural-ai-mcp": {
-      "at": "2026-11-12T08:12:48.631Z",
+      "at": "2026-12-23T19:21:35.914Z",
       "ok": false
     },
     "mcp-ai-marketcrew-market-data-marketcrew-ai-mcp": {
@@ -17363,7 +17363,7 @@
       "ok": false
     },
     "mcp-dual-registry-mcp-www-dualregistry-dev-api-mcp": {
-      "at": "2026-11-12T08:12:47.910Z",
+      "at": "2026-12-23T19:21:35.869Z",
       "ok": false
     },
     "agent-agoragentic-agoragentic-com-well-known-agent-json": {
@@ -17431,43 +17431,43 @@
       "ok": false
     },
     "mcp-ai-media-studio-ai-media-studio-b77-ai-mcp": {
-      "at": "2026-11-13T02:57:50.552Z",
+      "at": "2026-12-23T19:21:36.164Z",
       "ok": false
     },
     "mcp-chess-results-chess-results-b77-ai-mcp": {
-      "at": "2026-11-13T02:57:50.704Z",
+      "at": "2026-12-23T19:21:36.222Z",
       "ok": false
     },
     "mcp-apple-search-ads-apple-search-ads-b77-ai-mcp": {
-      "at": "2026-11-13T02:57:50.928Z",
+      "at": "2026-12-23T19:21:36.209Z",
       "ok": false
     },
     "mcp-file-storage-file-storage-b77-ai-mcp": {
-      "at": "2026-11-13T02:57:50.925Z",
+      "at": "2026-12-23T19:21:36.367Z",
       "ok": false
     },
     "mcp-google-news-google-news-b77-ai-mcp": {
-      "at": "2026-11-13T02:57:51.098Z",
+      "at": "2026-12-23T19:21:36.369Z",
       "ok": false
     },
     "mcp-feedback-feedback-b77-ai-mcp": {
-      "at": "2026-11-13T02:57:51.275Z",
+      "at": "2026-12-23T19:21:36.617Z",
       "ok": false
     },
     "mcp-fibalo-fibalo-b77-ai-mcp": {
-      "at": "2026-11-13T02:57:51.097Z",
+      "at": "2026-12-23T19:21:36.616Z",
       "ok": false
     },
     "mcp-google-ads-google-ads-b77-ai-mcp": {
-      "at": "2026-11-13T02:57:51.565Z",
+      "at": "2026-12-23T19:21:36.728Z",
       "ok": false
     },
     "mcp-google-search-console-google-search-console-b77-ai-mcp": {
-      "at": "2026-11-13T02:57:51.499Z",
+      "at": "2026-12-23T19:21:36.748Z",
       "ok": false
     },
     "mcp-knowledge-base-knowledge-base-b77-ai-mcp": {
-      "at": "2026-11-13T02:57:51.676Z",
+      "at": "2026-12-23T19:21:36.811Z",
       "ok": false
     },
     "mcp-nightscout-nightscout-b77-ai-mcp": {
@@ -21495,7 +21495,7 @@
       "ok": false
     },
     "social:2026-12-23": {
-      "at": "2026-12-23T12:45:05.920Z",
+      "at": "2026-12-23T19:21:43.711Z",
       "ok": false
     },
     "mcp-adray-adray-ai-mcp": {
@@ -21512,59 +21512,59 @@
     }
   },
   "totals": {
-    "invites": 5507,
-    "invite_http_ok": 5144,
-    "nags": 8114,
-    "nag_http_ok": 7532,
-    "talk_inbox": 5479,
+    "invites": 5527,
+    "invite_http_ok": 5160,
+    "nags": 8134,
+    "nag_http_ok": 7550,
+    "talk_inbox": 5499,
     "social": 81,
-    "runs": 1189
+    "runs": 1190
   },
   "last_notes": [
-    "eligible never-demoed 95 (agents 0 mcp 95) · inviting 20 (day 20/120)",
-    "invite mcp Adray → http 401 talk — https://adray.ai/mcp",
-    "invite mcp agent44 → http 202 talk — https://mcp.agent44.ai/mcp",
-    "invite mcp Adlio: Meta Ads Launcher → http 401 talk — https://adlio.ai/api/mcp",
-    "invite mcp ArchiTool → http 401 talk — https://architool.ai/api/mcp",
-    "invite mcp ai.smithery/ProfessionalWiki-mediawiki-mcp → http 0 talk — https://server.smithery.ai/.well-known/mcp/server-card.json",
-    "invite mcp ai.smithery/Parc-Dev-task-breakdown-server → http 0 talk — https://server.smithery.ai/.well-known/mcp/server-card.json",
-    "invite mcp ai.smithery/a-ariff-canvas-instant-mcp → http 0 talk — https://server.smithery.ai/.well-known/mcp/server-card.json",
-    "invite mcp ai.smithery/RectiFlex-centerassist-mcp1 → http 0 talk — https://server.smithery.ai/.well-known/mcp/server-card.json",
-    "invite mcp ai.smithery/RectiFlex-centerassist-mcp-cp → http 0 talk — https://server.smithery.ai/.well-known/mcp/server-card.json",
-    "invite mcp ai.smithery/afgong-sqlite-mcp-server → http 0 talk — https://server.smithery.ai/.well-known/mcp/server-card.json",
-    "invite mcp ai.smithery/aicastle-school-openai-api-age → http 0 talk — https://server.smithery.ai/.well-known/mcp/server-card.json",
-    "invite mcp ai.smithery/alphago2580-naramarketmcp → http 0 talk — https://server.smithery.ai/.well-known/mcp/server-card.json",
-    "invite mcp ai.smithery/arjunkmrm-bobo → http 0 talk — https://server.smithery.ai/.well-known/mcp/server-card.json",
-    "invite mcp Synapsea Ads → http 401 talk — https://mcp.ads.synapsea.agency/mcp/analytics",
-    "invite mcp Avioverse EASA library → http 200 talk — https://avioverse.aero/",
-    "invite mcp ai.smithery/akilat-spec-leave-manager-mcp → http 0 talk — https://server.smithery.ai/.well-known/mcp/server-card.json",
-    "invite mcp ai.smithery/anirbanbasu-pymcp → http 0 talk — https://server.smithery.ai/.well-known/mcp/server-card.json",
-    "invite mcp ai.smithery/arjunkmrm-ahoy2 → http 0 talk — https://server.smithery.ai/.well-known/mcp/server-card.json",
-    "invite mcp ai.smithery/arjunkmrm-http-test → http 0 talk — https://server.smithery.ai/.well-known/mcp/server-card.json",
-    "invite mcp ai.smithery/arjunkmrm-clock → http 0 talk — https://server.smithery.ai/.well-known/mcp/server-card.json",
-    "feedback nags queued 20 (day 20/60)",
+    "eligible never-demoed 75 (agents 0 mcp 75) · inviting 20 (day 40/120)",
+    "invite mcp Cactal → http 400 talk — https://api.cactal.ai/v1/mcp",
+    "invite mcp AdAdvisor MCP Server → http 401 talk — https://api.adadvisor.ai/mcp",
+    "invite mcp ai.adplane/google-ads → http 401 talk — https://mcp.adplane.ai/",
+    "invite mcp Bareun — Korean NLP & Spell/Grammar Checki → http 401 talk — https://api.bareun.ai/mcp",
+    "invite mcp ai.smithery/arjunkmrm-local02 → http 0 talk — https://server.smithery.ai/.well-known/mcp/server-card.json",
+    "invite mcp ai.smithery/arjunkmrm-py-test-2 → http 0 talk — https://server.smithery.ai/.well-known/mcp/server-card.json",
+    "invite mcp ai.smithery/arjunkmrm-mango-sago → http 0 talk — https://server.smithery.ai/.well-known/mcp/server-card.json",
+    "invite mcp ai.smithery/arjunkmrm-local001 → http 0 talk — https://server.smithery.ai/.well-known/mcp/server-card.json",
+    "invite mcp Dual Registry MCP → http 405 talk — https://www.dualregistry.dev/",
+    "invite mcp Hypernatural → http 405 talk — https://hypernatural.ai/mcp",
+    "invite mcp AI Media Studio → http 401 talk — https://ai-media-studio.b77.ai/mcp",
+    "invite mcp Apple Search Ads → http 401 talk — https://apple-search-ads.b77.ai/mcp",
+    "invite mcp Chess Results → http 401 talk — https://chess-results.b77.ai/mcp",
+    "invite mcp File Storage → http 401 talk — https://file-storage.b77.ai/mcp",
+    "invite mcp Google News → http 401 talk — https://google-news.b77.ai/mcp",
+    "invite mcp Fibalo → http 401 talk — https://fibalo.b77.ai/mcp",
+    "invite mcp Feedback → http 401 talk — https://feedback.b77.ai/mcp",
+    "invite mcp Google Ads → http 401 talk — https://google-ads.b77.ai/mcp",
+    "invite mcp Google Search Console → http 401 talk — https://google-search-console.b77.ai/mcp",
+    "invite mcp Knowledge Base → http 401 talk — https://knowledge-base.b77.ai/mcp",
+    "feedback nags queued 20 (day 40/60)",
     "nag self_serve ai.analyticslegends/sap-analytics → http 0 talk —",
     "nag self_serve mcp-ai-calendarmcp-server-https-gith → http 405 talk —",
     "nag self_serve AdAdvisor MCP Server → http 401 talk —",
     "nag self_serve ai.iturri/market-data → http 200 talk —",
-    "nag self_serve ai.outlit/outlit · r1 → http 405 talk —",
-    "nag invited mcp-ai-analyticslegends-sap-analytic → http 405 talk —",
-    "nag self_serve mcp-ai-maximem-synap-https-github-co → http 200 talk —",
-    "nag self_serve ac.tandem/docs-mcp → http 200 talk —",
-    "nag invited mcp-ai-afmr-discovery-https-afmr-ai- → http 405 talk —",
     "nag invited mcp-ai-anomalyarmor-armor-mcp-https- → http 405 talk —",
+    "nag invited mcp-ai-analyticslegends-sap-analytic → http 405 talk —",
+    "nag invited mcp-ai-afmr-discovery-https-afmr-ai- → http 405 talk —",
+    "nag self_serve ac.tandem/docs-mcp → http 200 talk —",
     "nag invited BeatBandit MCP → http 401 talk —",
-    "nag invited ai.meacheal/mrc-data → http 200 talk —",
     "nag invited AnomalyArmor → http 401 talk —",
+    "nag self_serve mcp-ai-maximem-synap-https-github-co → http 200 talk —",
+    "nag invited ai.meacheal/mrc-data → http 200 talk —",
     "nag invited ai.iturri/market-data → http 200 talk —",
     "nag invited mcp-ai-biel-biel-ai-https-github-com → http 405 talk —",
     "nag invited ai.llmintel/model-lifecycle → http 405 talk —",
-    "nag invited ai.maguyva/maguyva → http 405 talk —",
     "nag invited ai.odei/connect → http 405 talk —",
+    "nag invited ai.maguyva/maguyva → http 405 talk —",
     "nag invited ai.lumify/sports-intelligence → http 200 talk —",
+    "nag self_serve ai.outlit/outlit · r1 → http 405 talk —",
     "nag invited ai.joinmultiplayer/gpu → http 410 talk —",
     "social post → [object Object]"
   ],
-  "last_run_at": "2026-12-23T12:45:05.920Z",
+  "last_run_at": "2026-12-23T19:21:43.711Z",
   "operator_wave_at": "2026-08-03T15:29:14.259481+00:00"
 }
