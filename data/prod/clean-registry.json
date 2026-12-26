@@ -1,14 +1,14 @@
 {
   "day": "2026-12-26",
-  "updated_at": "2026-12-26T07:00:38.858Z",
+  "updated_at": "2026-12-26T14:05:34.210Z",
   "counts": {
-    "total": 1496,
-    "mcp": 1461,
+    "total": 1499,
+    "mcp": 1464,
     "agents": 35
   },
   "high_water": {
-    "total": 1496,
-    "mcp": 1461,
+    "total": 1499,
+    "mcp": 1464,
     "agents": 35
   },
   "items": {
@@ -16467,6 +16467,39 @@
       "score": 32,
       "handshake": "ok",
       "hold_reason": "grower remote-mcp-body 401"
+    },
+    "mcp-newscience-newscience-ac-well-known-mcp-json": {
+      "id": "mcp-newscience-newscience-ac-well-known-mcp-json",
+      "kind": "mcp",
+      "name": "NewScience",
+      "target": "https://newscience.ac/.well-known/mcp.json",
+      "approved_at": "2026-12-26T14:04:31.222Z",
+      "probed_at": "2026-12-26T14:04:31.222Z",
+      "score": 40,
+      "handshake": "ok",
+      "hold_reason": "grower mcp-card /.well-known/mcp.json"
+    },
+    "mcp-3drise-3drise-ai-mcp": {
+      "id": "mcp-3drise-3drise-ai-mcp",
+      "kind": "mcp",
+      "name": "3DRise",
+      "target": "https://3drise.ai/mcp",
+      "approved_at": "2026-12-26T14:04:34.002Z",
+      "probed_at": "2026-12-26T14:04:34.002Z",
+      "score": 32,
+      "handshake": "ok",
+      "hold_reason": "grower remote-mcp-body 405"
+    },
+    "mcp-agent-bus-agent-bus-ai-mcp": {
+      "id": "mcp-agent-bus-agent-bus-ai-mcp",
+      "kind": "mcp",
+      "name": "Agent Bus",
+      "target": "https://agent-bus.ai/mcp",
+      "approved_at": "2026-12-26T14:04:34.429Z",
+      "probed_at": "2026-12-26T14:04:34.429Z",
+      "score": 35,
+      "handshake": "ok",
+      "hold_reason": "grower remote-json 200"
     }
   },
   "policy": {
