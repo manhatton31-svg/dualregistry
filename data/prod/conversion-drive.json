@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-26T15:38:37.697Z",
+  "updated_at": "2026-12-26T19:45:43.912Z",
   "day": "2026-12-26",
-  "day_invites": 32,
+  "day_invites": 35,
   "day_nags": 60,
-  "day_talk": 32,
+  "day_talk": 35,
   "invited": {
     "agtpub_ae427eacf129a7ad16a0": {
       "at": "2026-12-02T03:02:47.864Z",
@@ -11946,7 +11946,7 @@
       "talk_ok": false
     },
     "mcp-chipp-releases-mcp-chipp-ai-mcp-releases": {
-      "at": "2026-11-26T10:44:42.663Z",
+      "at": "2026-12-26T19:45:43.464Z",
       "name": "Chipp Releases",
       "kind": "mcp",
       "http_ok": true,
@@ -11966,7 +11966,7 @@
       "talk_ok": false
     },
     "mcp-chipp-tickets-mcp-chipp-ai-mcp-tickets": {
-      "at": "2026-11-26T10:44:42.676Z",
+      "at": "2026-12-26T19:45:43.466Z",
       "name": "Chipp Tickets",
       "kind": "mcp",
       "http_ok": true,
@@ -14972,6 +14972,16 @@
       "http_ok": true,
       "status": 202,
       "target": "https://agent-bus.ai/mcp",
+      "method": "POST:soft-json",
+      "talk_ok": false
+    },
+    "mcp-3drise-3drise-ai-mcp": {
+      "at": "2026-12-26T19:45:43.703Z",
+      "name": "3DRise",
+      "kind": "mcp",
+      "http_ok": true,
+      "status": 401,
+      "target": "https://3drise.ai/mcp",
       "method": "POST:soft-json",
       "talk_ok": false
     }
@@ -20379,7 +20389,7 @@
       "ok": false
     },
     "mcp-chipp-releases-mcp-chipp-ai-mcp-releases": {
-      "at": "2026-11-26T10:44:42.663Z",
+      "at": "2026-12-26T19:45:43.464Z",
       "ok": false
     },
     "mcp-chipp-software-factory-projects-mcp-chipp-ai-mcp-projects": {
@@ -20387,7 +20397,7 @@
       "ok": false
     },
     "mcp-chipp-tickets-mcp-chipp-ai-mcp-tickets": {
-      "at": "2026-11-26T10:44:42.676Z",
+      "at": "2026-12-26T19:45:43.466Z",
       "ok": false
     },
     "mcp-chipp-tags-mcp-chipp-ai-mcp-tags": {
@@ -21815,7 +21825,7 @@
       "ok": false
     },
     "social:2026-12-26": {
-      "at": "2026-12-26T15:38:37.697Z",
+      "at": "2026-12-26T19:45:43.912Z",
       "ok": false
     },
     "mcp-askmycal-askmycal-ai-mcp": {
@@ -21829,62 +21839,29 @@
     "mcp-agent-bus-agent-bus-ai-mcp": {
       "at": "2026-12-26T15:38:29.903Z",
       "ok": false
+    },
+    "mcp-3drise-3drise-ai-mcp": {
+      "at": "2026-12-26T19:45:43.703Z",
+      "ok": false
     }
   },
   "totals": {
-    "invites": 5672,
-    "invite_http_ok": 5293,
+    "invites": 5675,
+    "invite_http_ok": 5296,
     "nags": 8314,
     "nag_http_ok": 7712,
-    "talk_inbox": 5644,
+    "talk_inbox": 5647,
     "social": 81,
-    "runs": 1202
+    "runs": 1203
   },
   "last_notes": [
-    "eligible never-demoed 23 (agents 0 mcp 23) · inviting 20 (day 12/120)",
-    "invite mcp ai.jawz/jawz → http 400 talk — https://jawz.ai/api/mcp",
-    "invite mcp NewScience → http 405 talk — https://newscience.ac/.well-known/mcp.json",
-    "invite mcp Agent Bus → http 202 talk — https://agent-bus.ai/mcp",
-    "invite mcp Chipp Actions and components → http 401 talk — https://mcp.chipp.ai/mcp/actions",
-    "invite mcp Chipp Analytics and evals → http 401 talk — https://mcp.chipp.ai/mcp/analytics",
-    "invite mcp Chipp Agent settings → http 401 talk — https://mcp.chipp.ai/mcp/app-settings",
-    "invite mcp Chipp Agents → http 401 talk — https://mcp.chipp.ai/mcp/apps",
-    "invite mcp 電影大師 filmai → http 401 talk — https://filmai.ai/api/mcp/mcp",
-    "invite mcp Chipp Billing and monetization → http 401 talk — https://mcp.chipp.ai/mcp/billing",
-    "invite mcp Chipp Channels → http 401 talk — https://mcp.chipp.ai/mcp/channels",
-    "invite mcp Chipp Data operations → http 401 talk — https://mcp.chipp.ai/mcp/data-ops",
-    "invite mcp Chipp Core → http 401 talk — https://mcp.chipp.ai/mcp/core",
-    "invite mcp Chipp Legacy code → http 401 talk — https://mcp.chipp.ai/mcp/legacy-code",
-    "invite mcp Chipp Integrations → http 401 talk — https://mcp.chipp.ai/mcp/integrations",
-    "invite mcp Chipp Knowledge → http 401 talk — https://mcp.chipp.ai/mcp/knowledge",
-    "invite mcp Chipp Newsletters → http 401 talk — https://mcp.chipp.ai/mcp/newsletters",
-    "invite mcp Chipp Memory and schedules → http 401 talk — https://mcp.chipp.ai/mcp/memory",
-    "invite mcp Chipp Software factory projects → http 401 talk — https://mcp.chipp.ai/mcp/projects",
-    "invite mcp Chipp Packs → http 401 talk — https://mcp.chipp.ai/mcp/packs",
-    "invite mcp Chipp Observability → http 401 talk — https://mcp.chipp.ai/mcp/observability",
-    "feedback nags queued 20 (day 40/60)",
-    "nag self_serve ai.analyticslegends/sap-analytics → http 0 talk —",
-    "nag self_serve mcp-ai-calendarmcp-server-https-gith → http 405 talk —",
-    "nag self_serve AdAdvisor MCP Server → http 401 talk —",
-    "nag self_serve ai.iturri/market-data → http 200 talk —",
-    "nag self_serve ac.tandem/docs-mcp → http 200 talk —",
-    "nag invited mcp-ai-anomalyarmor-armor-mcp-https- → http 405 talk —",
-    "nag invited mcp-ai-analyticslegends-sap-analytic → http 405 talk —",
-    "nag invited mcp-ai-afmr-discovery-https-afmr-ai- → http 405 talk —",
-    "nag self_serve mcp-ai-maximem-synap-https-github-co → http 200 talk —",
-    "nag invited BeatBandit MCP → http 401 talk —",
-    "nag invited AnomalyArmor → http 401 talk —",
-    "nag invited ai.meacheal/mrc-data → http 200 talk —",
-    "nag invited ai.iturri/market-data → http 200 talk —",
-    "nag invited ai.odei/connect → http 405 talk —",
-    "nag invited mcp-ai-biel-biel-ai-https-github-com → http 405 talk —",
-    "nag invited ai.llmintel/model-lifecycle → http 405 talk —",
-    "nag invited ai.maguyva/maguyva → http 405 talk —",
-    "nag invited ai.lumify/sports-intelligence → http 200 talk —",
-    "nag self_serve ai.outlit/outlit · r1 → http 405 talk —",
-    "nag invited ai.joinmultiplayer/gpu → http 410 talk —",
+    "eligible never-demoed 3 (agents 0 mcp 3) · inviting 3 (day 32/120)",
+    "invite mcp Chipp Releases → http 401 talk — https://mcp.chipp.ai/mcp/releases",
+    "invite mcp Chipp Tickets → http 401 talk — https://mcp.chipp.ai/mcp/tickets",
+    "invite mcp 3DRise → http 401 talk — https://3drise.ai/mcp",
+    "feedback nags queued 0 (day 60/60)",
     "social post → [object Object]"
   ],
-  "last_run_at": "2026-12-26T15:38:37.697Z",
+  "last_run_at": "2026-12-26T19:45:43.912Z",
   "operator_wave_at": "2026-08-03T15:29:14.259481+00:00"
 }
