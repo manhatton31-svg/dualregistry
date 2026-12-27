@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-27T16:34:43.898Z",
+  "updated_at": "2026-12-27T20:58:55.332Z",
   "day": "2026-12-27",
-  "day_invites": 17,
+  "day_invites": 27,
   "day_nags": 60,
-  "day_talk": 17,
+  "day_talk": 27,
   "invited": {
     "agtpub_ae427eacf129a7ad16a0": {
       "at": "2026-12-02T03:02:47.864Z",
@@ -7036,17 +7036,17 @@
       "talk_ok": false
     },
     "mcp-dynt-api-dynt-ai-mcp": {
-      "at": "2026-11-27T20:15:28.492Z",
+      "at": "2026-12-27T20:58:55.209Z",
       "name": "Dynt",
       "kind": "mcp",
-      "http_ok": true,
-      "status": 401,
-      "target": "https://api.dynt.ai/mcp",
-      "method": "POST:soft-json",
+      "http_ok": false,
+      "status": 429,
+      "target": "https://api.dynt.ai/.well-known/mcp/server-card.json",
+      "method": "POST:tasks-send",
       "talk_ok": false
     },
     "mcp-immopix-immopix-ai-mcp": {
-      "at": "2026-11-27T20:15:28.356Z",
+      "at": "2026-12-27T20:58:52.416Z",
       "name": "Immopix",
       "kind": "mcp",
       "http_ok": true,
@@ -9416,7 +9416,7 @@
       "talk_ok": false
     },
     "mcp-connie-mcp-connie-ai": {
-      "at": "2026-11-27T20:15:28.372Z",
+      "at": "2026-12-27T20:58:52.090Z",
       "name": "Connie",
       "kind": "mcp",
       "http_ok": true,
@@ -9426,7 +9426,7 @@
       "talk_ok": false
     },
     "mcp-ekwo-os-open-source-accounting-ledger-invoices-a-mcp-ekwo-ai-mcp": {
-      "at": "2026-11-27T20:15:28.215Z",
+      "at": "2026-12-27T20:58:52.203Z",
       "name": "Ekwo OS — open source accounting: ledger, invoices and VAT on your own Supabase ",
       "kind": "mcp",
       "http_ok": true,
@@ -12006,17 +12006,17 @@
       "talk_ok": false
     },
     "mcp-bobos-dispatcher-dispatcher-bobos-ai-mcp-v1-control": {
-      "at": "2026-11-27T20:15:29.966Z",
+      "at": "2026-12-27T20:58:52.507Z",
       "name": "Bobos Dispatcher",
       "kind": "mcp",
-      "http_ok": false,
-      "status": 403,
-      "target": "https://dispatcher.bobos.ai/.well-known/mcp/server-card.json",
-      "method": "POST:tasks-send",
+      "http_ok": true,
+      "status": 401,
+      "target": "https://dispatcher.bobos.ai/mcp/v1/control",
+      "method": "POST:soft-json",
       "talk_ok": false
     },
     "mcp-akaphone-app-akaphone-ai-mcp": {
-      "at": "2026-11-27T20:15:28.104Z",
+      "at": "2026-12-27T20:58:52.196Z",
       "name": "AkaPhone",
       "kind": "mcp",
       "http_ok": true,
@@ -13566,7 +13566,7 @@
       "talk_ok": false
     },
     "mcp-autorfp-ai-autorfp-ai-mcp-json": {
-      "at": "2026-11-27T20:15:28.083Z",
+      "at": "2026-12-27T20:58:51.891Z",
       "name": "AutoRFP.ai",
       "kind": "mcp",
       "http_ok": true,
@@ -15053,6 +15053,36 @@
       "status": 200,
       "target": "https://acutel.ai/mcp",
       "method": "POST:a2a-message",
+      "talk_ok": false
+    },
+    "mcp-88bookings-ai-australia-s-massage-beauty-wellnes-88bookings-ai-well-known-mcp-json": {
+      "at": "2026-12-27T20:58:52.756Z",
+      "name": "88bookings.ai — Australia's Massage, Beauty & Wellness Directory",
+      "kind": "mcp",
+      "http_ok": true,
+      "status": 200,
+      "target": "https://88bookings.ai/.well-known/mcp.json",
+      "method": "GET",
+      "talk_ok": false
+    },
+    "mcp-wiro-for-agencies-app-wiro-ae-wapi-mcp": {
+      "at": "2026-12-27T20:58:52.785Z",
+      "name": "Wiro for Agencies",
+      "kind": "mcp",
+      "http_ok": true,
+      "status": 401,
+      "target": "https://app.wiro.ae/wapi/mcp",
+      "method": "POST:soft-json",
+      "talk_ok": false
+    },
+    "mcp-associatepro-app-associatepro-ai-ci-plugin-mcp": {
+      "at": "2026-12-27T20:58:52.871Z",
+      "name": "AssociatePro",
+      "kind": "mcp",
+      "http_ok": true,
+      "status": 401,
+      "target": "https://app.associatepro.ai/ci/plugin/mcp",
+      "method": "POST:soft-json",
       "talk_ok": false
     }
   },
@@ -18143,7 +18173,7 @@
       "ok": false
     },
     "mcp-dynt-api-dynt-ai-mcp": {
-      "at": "2026-11-27T20:15:28.492Z",
+      "at": "2026-12-27T20:58:55.209Z",
       "ok": false
     },
     "social:2026-08-29": {
@@ -18151,7 +18181,7 @@
       "ok": false
     },
     "mcp-immopix-immopix-ai-mcp": {
-      "at": "2026-11-27T20:15:28.356Z",
+      "at": "2026-12-27T20:58:52.416Z",
       "ok": false
     },
     "mcp-ai-levelfour-levelfour-mcp-mcp-levelfour-ai-mcp": {
@@ -19331,11 +19361,11 @@
       "ok": false
     },
     "mcp-connie-mcp-connie-ai": {
-      "at": "2026-11-27T20:15:28.372Z",
+      "at": "2026-12-27T20:58:52.090Z",
       "ok": false
     },
     "mcp-ekwo-os-open-source-accounting-ledger-invoices-a-mcp-ekwo-ai-mcp": {
-      "at": "2026-11-27T20:15:28.215Z",
+      "at": "2026-12-27T20:58:52.203Z",
       "ok": false
     },
     "mcp-fenbs-fenbs-ai-api-mcp": {
@@ -20487,11 +20517,11 @@
       "ok": false
     },
     "mcp-bobos-dispatcher-dispatcher-bobos-ai-mcp-v1-control": {
-      "at": "2026-11-27T20:15:29.966Z",
+      "at": "2026-12-27T20:58:52.507Z",
       "ok": false
     },
     "mcp-akaphone-app-akaphone-ai-mcp": {
-      "at": "2026-11-27T20:15:28.104Z",
+      "at": "2026-12-27T20:58:52.196Z",
       "ok": false
     },
     "mcp-anyforge-crew-anyforge-ai-api-mcp": {
@@ -21231,7 +21261,7 @@
       "ok": false
     },
     "mcp-autorfp-ai-autorfp-ai-mcp-json": {
-      "at": "2026-11-27T20:15:28.083Z",
+      "at": "2026-12-27T20:58:51.891Z",
       "ok": false
     },
     "mcp-open-alvary-api-open-alvary-ai-mcp": {
@@ -21919,7 +21949,7 @@
       "ok": false
     },
     "social:2026-12-27": {
-      "at": "2026-12-27T16:34:43.898Z",
+      "at": "2026-12-27T20:58:55.331Z",
       "ok": false
     },
     "mcp-menoosh-menoosh-ae-mcp": {
@@ -21945,47 +21975,44 @@
     "mcp-acutel-acutel-ai-mcp": {
       "at": "2026-12-27T16:34:34.906Z",
       "ok": false
+    },
+    "mcp-88bookings-ai-australia-s-massage-beauty-wellnes-88bookings-ai-well-known-mcp-json": {
+      "at": "2026-12-27T20:58:52.756Z",
+      "ok": false
+    },
+    "mcp-wiro-for-agencies-app-wiro-ae-wapi-mcp": {
+      "at": "2026-12-27T20:58:52.785Z",
+      "ok": false
+    },
+    "mcp-associatepro-app-associatepro-ai-ci-plugin-mcp": {
+      "at": "2026-12-27T20:58:52.871Z",
+      "ok": false
     }
   },
   "totals": {
-    "invites": 5705,
-    "invite_http_ok": 5325,
+    "invites": 5715,
+    "invite_http_ok": 5334,
     "nags": 8374,
     "nag_http_ok": 7766,
-    "talk_inbox": 5677,
+    "talk_inbox": 5687,
     "social": 81,
-    "runs": 1207
+    "runs": 1208
   },
   "last_notes": [
-    "eligible never-demoed 5 (agents 0 mcp 5) · inviting 5 (day 12/120)",
-    "invite mcp JustIdea Agency → http 405 talk — https://justidea.agency/.well-known/mcp/server-card.json",
-    "invite mcp Biotech Catalyst Calendar 2027 & JPM Healt → http 405 talk — https://newscience.ac/.well-known/mcp/server-card.json",
-    "invite mcp AI Lattice → http 202 talk — https://ailattice.ai/mcp",
-    "invite mcp ANYTUTOR → http 405 talk — https://anytutor.ai/.well-known/mcp/server-card.json",
-    "invite mcp Acutel → http 200 talk — https://acutel.ai/mcp",
-    "feedback nags queued 20 (day 40/60)",
-    "nag self_serve ai.analyticslegends/sap-analytics → http 0 talk —",
-    "nag self_serve mcp-ai-calendarmcp-server-https-gith → http 405 talk —",
-    "nag self_serve AdAdvisor MCP Server → http 401 talk —",
-    "nag self_serve ai.iturri/market-data → http 200 talk —",
-    "nag self_serve ac.tandem/docs-mcp → http 200 talk —",
-    "nag invited mcp-ai-analyticslegends-sap-analytic → http 405 talk —",
-    "nag invited mcp-ai-afmr-discovery-https-afmr-ai- → http 405 talk —",
-    "nag self_serve mcp-ai-maximem-synap-https-github-co → http 200 talk —",
-    "nag invited BeatBandit MCP → http 401 talk —",
-    "nag invited mcp-ai-anomalyarmor-armor-mcp-https- → http 405 talk —",
-    "nag invited AnomalyArmor → http 401 talk —",
-    "nag invited ai.meacheal/mrc-data → http 200 talk —",
-    "nag invited ai.iturri/market-data → http 200 talk —",
-    "nag invited mcp-ai-biel-biel-ai-https-github-com → http 405 talk —",
-    "nag invited ai.odei/connect → http 405 talk —",
-    "nag invited ai.llmintel/model-lifecycle → http 405 talk —",
-    "nag self_serve ai.outlit/outlit · r1 → http 405 talk —",
-    "nag invited ai.maguyva/maguyva → http 405 talk —",
-    "nag invited ai.lumify/sports-intelligence → http 200 talk —",
-    "nag invited ai.joinmultiplayer/gpu → http 410 talk —",
+    "eligible never-demoed 10 (agents 0 mcp 10) · inviting 10 (day 17/120)",
+    "invite mcp AutoRFP.ai → http 200 talk — https://autorfp.ai/mcp.json",
+    "invite mcp Connie → http 401 talk — https://mcp.connie.ai/",
+    "invite mcp Ekwo OS — open source accounting: ledger,  → http 401 talk — https://mcp.ekwo.ai/mcp",
+    "invite mcp AkaPhone → http 401 talk — https://app.akaphone.ai/mcp",
+    "invite mcp Immopix → http 401 talk — https://immopix.ai/mcp",
+    "invite mcp Bobos Dispatcher → http 401 talk — https://dispatcher.bobos.ai/mcp/v1/control",
+    "invite mcp 88bookings.ai — Australia's Massage, Beaut → http 200 talk — https://88bookings.ai/.well-known/mcp.json",
+    "invite mcp Wiro for Agencies → http 401 talk — https://app.wiro.ae/wapi/mcp",
+    "invite mcp AssociatePro → http 401 talk — https://app.associatepro.ai/ci/plugin/mcp",
+    "invite mcp Dynt → http 429 talk — https://api.dynt.ai/.well-known/mcp/server-card.json",
+    "feedback nags queued 0 (day 60/60)",
     "social post → [object Object]"
   ],
-  "last_run_at": "2026-12-27T16:34:43.898Z",
+  "last_run_at": "2026-12-27T20:58:55.331Z",
   "operator_wave_at": "2026-08-03T15:29:14.259481+00:00"
 }
