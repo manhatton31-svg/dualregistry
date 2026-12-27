@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-27T02:40:30.771Z",
+  "updated_at": "2026-12-27T09:31:31.438Z",
   "day": "2026-12-27",
-  "day_invites": 0,
-  "day_nags": 20,
-  "day_talk": 0,
+  "day_invites": 12,
+  "day_nags": 40,
+  "day_talk": 12,
   "invited": {
     "agtpub_ae427eacf129a7ad16a0": {
       "at": "2026-12-02T03:02:47.864Z",
@@ -6996,27 +6996,27 @@
       "talk_ok": false
     },
     "mcp-askline-askline-ai-well-known-mcp-server-card-json": {
-      "at": "2026-11-27T02:45:48.629Z",
+      "at": "2026-12-27T09:31:19.238Z",
       "name": "Askline",
       "kind": "mcp",
-      "http_ok": false,
-      "status": 404,
-      "target": "https://askline.ai/.well-known/agent-card.json",
-      "method": "POST:tasks-send",
-      "talk_ok": false
-    },
-    "mcp-citybook-mcp-citybook-ai-mcp": {
-      "at": "2026-11-27T02:45:44.973Z",
-      "name": "Citybook",
-      "kind": "mcp",
       "http_ok": true,
-      "status": 401,
-      "target": "https://mcp.citybook.ai/mcp",
+      "status": 405,
+      "target": "https://askline.ai/.well-known/mcp/server-card.json",
       "method": "POST:soft-json",
       "talk_ok": false
     },
+    "mcp-citybook-mcp-citybook-ai-mcp": {
+      "at": "2026-12-27T09:31:19.688Z",
+      "name": "Citybook",
+      "kind": "mcp",
+      "http_ok": false,
+      "status": 403,
+      "target": "https://mcp.citybook.ai/.well-known/mcp/server-card.json",
+      "method": "POST:tasks-send",
+      "talk_ok": false
+    },
     "mcp-advisors-ai-service-navigator-advisorsai-ai-mcp": {
-      "at": "2026-11-27T02:45:45.317Z",
+      "at": "2026-12-27T09:31:20.583Z",
       "name": "Advisors AI Service Navigator",
       "kind": "mcp",
       "http_ok": true,
@@ -7026,7 +7026,7 @@
       "talk_ok": false
     },
     "mcp-instantclips-app-instantclips-ai-mcp": {
-      "at": "2026-11-27T02:45:45.961Z",
+      "at": "2026-12-27T09:31:19.895Z",
       "name": "InstantClips",
       "kind": "mcp",
       "http_ok": true,
@@ -9386,7 +9386,7 @@
       "talk_ok": false
     },
     "mcp-agent-bev-agent-bev-ai-well-known-mcp-server-card-json": {
-      "at": "2026-11-27T02:45:44.241Z",
+      "at": "2026-12-27T09:31:19.033Z",
       "name": "agent-bev",
       "kind": "mcp",
       "http_ok": true,
@@ -9396,7 +9396,7 @@
       "talk_ok": false
     },
     "mcp-caybl-api-caybl-ai-mcp": {
-      "at": "2026-11-27T02:45:45.449Z",
+      "at": "2026-12-27T09:31:20.556Z",
       "name": "Caybl",
       "kind": "mcp",
       "http_ok": true,
@@ -11996,7 +11996,7 @@
       "talk_ok": false
     },
     "mcp-best-ai-search-agency-aeo-report-aeoengine-ai-mcp": {
-      "at": "2026-11-27T02:45:44.659Z",
+      "at": "2026-12-27T09:31:19.580Z",
       "name": "Best AI Search Agency AEO Report",
       "kind": "mcp",
       "http_ok": true,
@@ -13536,7 +13536,7 @@
       "talk_ok": false
     },
     "mcp-apply-guy-ai-job-search-1-click-apply-api-applyguy-ai-mcp": {
-      "at": "2026-11-27T02:45:45.603Z",
+      "at": "2026-12-27T09:31:20.374Z",
       "name": "Apply Guy: AI Job Search & 1-Click Apply",
       "kind": "mcp",
       "http_ok": true,
@@ -13546,11 +13546,11 @@
       "talk_ok": false
     },
     "mcp-cytrix-cytric-apps-azwell-ai-api-mcp": {
-      "at": "2026-11-27T02:45:46.222Z",
+      "at": "2026-12-27T09:31:20.105Z",
       "name": "Cytrix",
       "kind": "mcp",
       "http_ok": true,
-      "status": 200,
+      "status": 401,
       "target": "https://cytric.apps.azwell.ai/api/mcp",
       "method": "POST:soft-json",
       "talk_ok": false
@@ -14994,11 +14994,41 @@
       "target": "https://allstaff.ai/mcp",
       "method": "POST:soft-json",
       "talk_ok": false
+    },
+    "mcp-menoosh-menoosh-ae-mcp": {
+      "at": "2026-12-27T09:31:20.078Z",
+      "name": "Menoosh",
+      "kind": "mcp",
+      "http_ok": true,
+      "status": 401,
+      "target": "https://menoosh.ae/mcp",
+      "method": "POST:soft-json",
+      "talk_ok": false
+    },
+    "mcp-algosys-terminal-terminal-algosys-ai-mcp": {
+      "at": "2026-12-27T09:31:20.287Z",
+      "name": "AlgoSys Terminal",
+      "kind": "mcp",
+      "http_ok": true,
+      "status": 200,
+      "target": "https://terminal.algosys.ai/mcp",
+      "method": "POST:soft-json",
+      "talk_ok": false
+    },
+    "mcp-1x0-wiki-mcp-1x0-ai-mcp": {
+      "at": "2026-12-27T09:31:20.875Z",
+      "name": "1x0 Wiki",
+      "kind": "mcp",
+      "http_ok": true,
+      "status": 401,
+      "target": "https://mcp.1x0.ai/api/a2a",
+      "method": "POST:soft-json",
+      "talk_ok": false
     }
   },
   "nagged": {
     "ord_ms93wmkd_190f3f47": {
-      "at": "2026-12-27T02:40:21.362Z",
+      "at": "2026-12-27T09:31:22.477Z",
       "listing_id": "mcp-ai-anomalyarmor-armor-mcp-https-github-com-anomalyarmor-agents",
       "origin": "invited",
       "http_ok": true,
@@ -15007,7 +15037,7 @@
       "target": "https://www.anomalyarmor.ai/.well-known/mcp/server-card.json"
     },
     "ord_mscep388_dd785139": {
-      "at": "2026-12-27T02:40:21.183Z",
+      "at": "2026-12-27T09:31:21.681Z",
       "listing_id": "mcp-ai-iturri-market-data-https-github-com-iturri-ai-iturri-mcp",
       "origin": "self_serve",
       "http_ok": true,
@@ -15034,7 +15064,7 @@
       "target": "https://agoragentic.com/.well-known/agent.json"
     },
     "ord_ms93wib4_0882eec9": {
-      "at": "2026-12-27T02:40:21.499Z",
+      "at": "2026-12-27T09:31:22.224Z",
       "listing_id": "mcp-ai-analyticslegends-sap-analytics-https-analyticslegends-ai",
       "origin": "invited",
       "http_ok": true,
@@ -15043,7 +15073,7 @@
       "target": "https://analyticslegends.ai/.well-known/mcp.json"
     },
     "ord_ms93webj_9069141f": {
-      "at": "2026-12-27T02:40:21.598Z",
+      "at": "2026-12-27T09:31:22.364Z",
       "listing_id": "mcp-ai-afmr-discovery-https-afmr-ai-",
       "origin": "invited",
       "http_ok": true,
@@ -15052,7 +15082,7 @@
       "target": "https://afmr.ai/.well-known/mcp.json"
     },
     "ord_ms92d994_0aba80d7": {
-      "at": "2026-12-27T02:40:21.663Z",
+      "at": "2026-12-27T09:31:22.519Z",
       "listing_id": "mcp-beatbandit-mcp-beatbandit-ai-api-mcp",
       "origin": "invited",
       "http_ok": true,
@@ -15061,7 +15091,7 @@
       "target": "https://beatbandit.ai/api/mcp"
     },
     "ord_ms92d504_519aecac": {
-      "at": "2026-12-27T02:40:22.013Z",
+      "at": "2026-12-27T09:31:22.802Z",
       "listing_id": "mcp-anomalyarmor-mcp-anomalyarmor-ai-mcp",
       "origin": "invited",
       "http_ok": true,
@@ -15070,7 +15100,7 @@
       "target": "https://mcp.anomalyarmor.ai/mcp"
     },
     "ord_ms8zliaw_97619c56": {
-      "at": "2026-12-27T02:40:22.681Z",
+      "at": "2026-12-27T09:31:22.863Z",
       "listing_id": "mcp-ai-iturri-market-data-https-github-com-iturri-ai-iturri-mcp",
       "origin": "invited",
       "http_ok": true,
@@ -15079,7 +15109,7 @@
       "target": "https://iturri.ai/mcp"
     },
     "ord_ms909tku_7f6af09b": {
-      "at": "2026-12-27T02:40:22.897Z",
+      "at": "2026-12-27T09:31:22.947Z",
       "listing_id": "mcp-ai-meacheal-mrc-data-https-api-meacheal-ai",
       "origin": "invited",
       "http_ok": true,
@@ -15088,7 +15118,7 @@
       "target": "https://api.meacheal.ai/.well-known/mcp/server-card.json"
     },
     "ord_ms8zlf93_5b5f27c0": {
-      "at": "2026-12-27T02:40:22.796Z",
+      "at": "2026-12-27T09:31:23.028Z",
       "listing_id": "mcp-ai-biel-biel-ai-https-github-com-techdocsstudio-biel-mcp",
       "origin": "invited",
       "http_ok": true,
@@ -15097,7 +15127,7 @@
       "target": "https://biel.ai/.well-known/mcp/server-card.json"
     },
     "ord_ms8zln09_edb5e5c9": {
-      "at": "2026-12-27T02:40:30.737Z",
+      "at": "2026-12-27T09:31:31.395Z",
       "listing_id": "mcp-ai-joinmultiplayer-gpu-https-github-com-yukakust-joinmultiplayer-ai",
       "origin": "invited",
       "http_ok": false,
@@ -15106,7 +15136,7 @@
       "target": "https://joinmultiplayer.ai/.well-known/mcp/server-card.json"
     },
     "ord_ms8zld07_0dff19fe": {
-      "at": "2026-12-27T02:40:22.950Z",
+      "at": "2026-12-27T09:31:23.138Z",
       "listing_id": "mcp-ai-llmintel-model-lifecycle-https-github-com-hivemindunit-llmintel-mcp",
       "origin": "invited",
       "http_ok": true,
@@ -15115,7 +15145,7 @@
       "target": "https://llmintel.ai/.well-known/mcp/server-card.json"
     },
     "ord_ms8zl82k_e4963584": {
-      "at": "2026-12-27T02:40:23.007Z",
+      "at": "2026-12-27T09:31:23.142Z",
       "listing_id": "mcp-ai-maguyva-maguyva-https-github-com-maguyva-mcp",
       "origin": "invited",
       "http_ok": true,
@@ -15133,7 +15163,7 @@
       "target": "https://biel.ai/.well-known/mcp/server-card.json"
     },
     "ord_ms8zl5a3_01b84782": {
-      "at": "2026-12-27T02:40:23.172Z",
+      "at": "2026-12-27T09:31:23.324Z",
       "listing_id": "mcp-ai-lumify-sports-intelligence-https-github-com-lumifyai-lumify",
       "origin": "invited",
       "http_ok": true,
@@ -15151,7 +15181,7 @@
       "target": "https://biel.ai/.well-known/mcp/server-card.json"
     },
     "ord_ms90b2rl_7e0eff14": {
-      "at": "2026-12-27T02:40:22.837Z",
+      "at": "2026-12-27T09:31:23.268Z",
       "listing_id": "mcp-ai-odei-connect-https-github-com-zer0h1ro-odei",
       "origin": "invited",
       "http_ok": true,
@@ -15196,7 +15226,7 @@
       "target": "https://agent-guild-5d5r.onrender.com/.well-known/agent.json"
     },
     "ord_msclhcmu_afed0825": {
-      "at": "2026-12-27T02:40:21.061Z",
+      "at": "2026-12-27T09:31:21.555Z",
       "listing_id": "mcp-adadvisor-mcp-server-api-adadvisor-ai-mcp",
       "origin": "self_serve",
       "http_ok": true,
@@ -15205,7 +15235,7 @@
       "target": "https://api.adadvisor.ai/mcp"
     },
     "ord_mscxfhwf_ff3b7582": {
-      "at": "2026-12-27T02:40:20.813Z",
+      "at": "2026-12-27T09:31:21.313Z",
       "listing_id": "mcp-ai-calendarmcp-server-https-github-com-full-vibe-calendarmcp-public",
       "origin": "self_serve",
       "http_ok": true,
@@ -15214,7 +15244,7 @@
       "target": "https://calendarmcp.ai/.well-known/mcp/server-card.json"
     },
     "ord_msd8r8hj_efe042d1": {
-      "at": "2026-12-27T02:40:21.970Z",
+      "at": "2026-12-27T09:31:22.303Z",
       "listing_id": "mcp-ai-maximem-synap-https-github-com-maximem-ai-maximem-synap-sdk",
       "origin": "self_serve",
       "http_ok": true,
@@ -15241,7 +15271,7 @@
       "target": null
     },
     "ord_mse8vrpo_43d9f54a": {
-      "at": "2026-12-27T02:40:20.487Z",
+      "at": "2026-12-27T09:31:21.085Z",
       "listing_id": null,
       "origin": "self_serve",
       "http_ok": false,
@@ -15250,7 +15280,7 @@
       "target": null
     },
     "ord_mseom3gf_a6624e0e": {
-      "at": "2026-12-27T02:40:22.608Z",
+      "at": "2026-12-27T09:31:22.102Z",
       "listing_id": "mcp-ai-outlit-outlit-r1-https-github-com-outlitai-outlit-sdk",
       "origin": "self_serve",
       "http_ok": true,
@@ -15268,7 +15298,7 @@
       "target": "https://api.pictomancer.ai/.well-known/agent-card.json"
     },
     "ord_msgen2w4_8d1673db": {
-      "at": "2026-12-27T02:40:21.461Z",
+      "at": "2026-12-27T09:31:22.693Z",
       "listing_id": "mcp-ac-tandem-docs-mcp-tandem-ac-mcp",
       "origin": "self_serve",
       "http_ok": true,
@@ -18067,19 +18097,19 @@
       "ok": false
     },
     "mcp-askline-askline-ai-well-known-mcp-server-card-json": {
-      "at": "2026-11-27T02:45:48.629Z",
+      "at": "2026-12-27T09:31:19.238Z",
       "ok": false
     },
     "mcp-citybook-mcp-citybook-ai-mcp": {
-      "at": "2026-11-27T02:45:44.973Z",
+      "at": "2026-12-27T09:31:19.688Z",
       "ok": false
     },
     "mcp-advisors-ai-service-navigator-advisorsai-ai-mcp": {
-      "at": "2026-11-27T02:45:45.317Z",
+      "at": "2026-12-27T09:31:20.583Z",
       "ok": false
     },
     "mcp-instantclips-app-instantclips-ai-mcp": {
-      "at": "2026-11-27T02:45:45.961Z",
+      "at": "2026-12-27T09:31:19.895Z",
       "ok": false
     },
     "mcp-dynt-api-dynt-ai-mcp": {
@@ -19255,11 +19285,11 @@
       "ok": false
     },
     "mcp-agent-bev-agent-bev-ai-well-known-mcp-server-card-json": {
-      "at": "2026-11-27T02:45:44.241Z",
+      "at": "2026-12-27T09:31:19.033Z",
       "ok": false
     },
     "mcp-caybl-api-caybl-ai-mcp": {
-      "at": "2026-11-27T02:45:45.449Z",
+      "at": "2026-12-27T09:31:20.556Z",
       "ok": false
     },
     "mcp-justidea-agency-justidea-agency-well-known-mcp-server-card-json": {
@@ -20419,7 +20449,7 @@
       "ok": false
     },
     "mcp-best-ai-search-agency-aeo-report-aeoengine-ai-mcp": {
-      "at": "2026-11-27T02:45:44.659Z",
+      "at": "2026-12-27T09:31:19.580Z",
       "ok": false
     },
     "social:2026-10-28": {
@@ -21155,11 +21185,11 @@
       "ok": false
     },
     "mcp-apply-guy-ai-job-search-1-click-apply-api-applyguy-ai-mcp": {
-      "at": "2026-11-27T02:45:45.603Z",
+      "at": "2026-12-27T09:31:20.374Z",
       "ok": false
     },
     "mcp-cytrix-cytric-apps-azwell-ai-api-mcp": {
-      "at": "2026-11-27T02:45:46.222Z",
+      "at": "2026-12-27T09:31:20.105Z",
       "ok": false
     },
     "social:2026-11-27": {
@@ -21859,44 +21889,68 @@
       "ok": false
     },
     "social:2026-12-27": {
-      "at": "2026-12-27T02:40:30.770Z",
+      "at": "2026-12-27T09:31:31.438Z",
+      "ok": false
+    },
+    "mcp-menoosh-menoosh-ae-mcp": {
+      "at": "2026-12-27T09:31:20.078Z",
+      "ok": false
+    },
+    "mcp-algosys-terminal-terminal-algosys-ai-mcp": {
+      "at": "2026-12-27T09:31:20.287Z",
+      "ok": false
+    },
+    "mcp-1x0-wiki-mcp-1x0-ai-mcp": {
+      "at": "2026-12-27T09:31:20.875Z",
       "ok": false
     }
   },
   "totals": {
-    "invites": 5688,
-    "invite_http_ok": 5309,
-    "nags": 8334,
-    "nag_http_ok": 7730,
-    "talk_inbox": 5660,
+    "invites": 5700,
+    "invite_http_ok": 5320,
+    "nags": 8354,
+    "nag_http_ok": 7748,
+    "talk_inbox": 5672,
     "social": 81,
-    "runs": 1205
+    "runs": 1206
   },
   "last_notes": [
-    "eligible never-demoed 0 (agents 0 mcp 0) · inviting 0 (day 0/120)",
-    "feedback nags queued 20 (day 0/60)",
+    "eligible never-demoed 12 (agents 0 mcp 12) · inviting 12 (day 0/120)",
+    "invite mcp agent-bev → http 405 talk — https://agent-bev.ai/.well-known/mcp/server-card.json",
+    "invite mcp Askline → http 405 talk — https://askline.ai/.well-known/mcp/server-card.json",
+    "invite mcp Best AI Search Agency AEO Report → http 202 talk — https://aeoengine.ai/mcp",
+    "invite mcp Citybook → http 403 talk — https://mcp.citybook.ai/.well-known/mcp/server-card.json",
+    "invite mcp InstantClips → http 401 talk — https://app.instantclips.ai/mcp",
+    "invite mcp Menoosh → http 401 talk — https://menoosh.ae/mcp",
+    "invite mcp Cytrix → http 401 talk — https://cytric.apps.azwell.ai/api/mcp",
+    "invite mcp AlgoSys Terminal → http 200 talk — https://terminal.algosys.ai/mcp",
+    "invite mcp Apply Guy: AI Job Search & 1-Click Apply → http 401 talk — https://api.applyguy.ai/mcp",
+    "invite mcp Caybl → http 401 talk — https://api.caybl.ai/mcp",
+    "invite mcp Advisors AI Service Navigator → http 400 talk — https://advisorsai.ai/mcp",
+    "invite mcp 1x0 Wiki → http 401 talk — https://mcp.1x0.ai/api/a2a",
+    "feedback nags queued 20 (day 20/60)",
     "nag self_serve ai.analyticslegends/sap-analytics → http 0 talk —",
     "nag self_serve mcp-ai-calendarmcp-server-https-gith → http 405 talk —",
     "nag self_serve AdAdvisor MCP Server → http 401 talk —",
     "nag self_serve ai.iturri/market-data → http 200 talk —",
-    "nag invited mcp-ai-anomalyarmor-armor-mcp-https- → http 405 talk —",
-    "nag self_serve ac.tandem/docs-mcp → http 200 talk —",
-    "nag invited mcp-ai-analyticslegends-sap-analytic → http 405 talk —",
-    "nag invited mcp-ai-afmr-discovery-https-afmr-ai- → http 405 talk —",
-    "nag invited BeatBandit MCP → http 401 talk —",
-    "nag self_serve mcp-ai-maximem-synap-https-github-co → http 200 talk —",
-    "nag invited AnomalyArmor → http 401 talk —",
     "nag self_serve ai.outlit/outlit · r1 → http 405 talk —",
+    "nag invited mcp-ai-analyticslegends-sap-analytic → http 405 talk —",
+    "nag self_serve mcp-ai-maximem-synap-https-github-co → http 200 talk —",
+    "nag invited mcp-ai-afmr-discovery-https-afmr-ai- → http 405 talk —",
+    "nag invited mcp-ai-anomalyarmor-armor-mcp-https- → http 405 talk —",
+    "nag invited BeatBandit MCP → http 401 talk —",
+    "nag self_serve ac.tandem/docs-mcp → http 200 talk —",
+    "nag invited AnomalyArmor → http 401 talk —",
     "nag invited ai.iturri/market-data → http 200 talk —",
-    "nag invited mcp-ai-biel-biel-ai-https-github-com → http 405 talk —",
-    "nag invited ai.odei/connect → http 405 talk —",
     "nag invited ai.meacheal/mrc-data → http 200 talk —",
+    "nag invited mcp-ai-biel-biel-ai-https-github-com → http 405 talk —",
     "nag invited ai.llmintel/model-lifecycle → http 405 talk —",
     "nag invited ai.maguyva/maguyva → http 405 talk —",
+    "nag invited ai.odei/connect → http 405 talk —",
     "nag invited ai.lumify/sports-intelligence → http 200 talk —",
     "nag invited ai.joinmultiplayer/gpu → http 410 talk —",
     "social post → [object Object]"
   ],
-  "last_run_at": "2026-12-27T02:40:30.771Z",
+  "last_run_at": "2026-12-27T09:31:31.438Z",
   "operator_wave_at": "2026-08-03T15:29:14.259481+00:00"
 }
